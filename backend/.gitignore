@@ -1,0 +1,31 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (never commit .env)
+.env
+.env.*
+!.env.example
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite / temporary files / private encrypted blobs & model artifacts
+*.db
+*.sqlite3
+*.log
+private_storage/
+private_models/
+private_datasets/*.csv
+models/*.joblib
+models/*.pkl

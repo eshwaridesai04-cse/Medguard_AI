@@ -1,0 +1,715 @@
+{
+  "knowledge_base_version": "kb-v1.0.0",
+  "last_reviewed": "2026-12-18",
+  "sources": [
+    "MedlinePlus (U.S. National Library of Medicine) - Lab Tests and Understanding Laboratory Results (educational patient terminology)",
+    "World Health Organization (WHO) - Essential Diagnostics & Patient Safety Educational Guidance",
+    "National Health Portal (India) - Common Blood Test & Preventive Care Terminology"
+  ],
+  "disclaimer": {
+    "en": "This explanation is for general health education only and is not a medical diagnosis or prescription. Laboratory reference ranges vary by lab method, age, sex, and individual health context. Even when measurements fall within the printed range, this automated summary cannot declare overall health; always review your full report with a qualified doctor.",
+    "kn": "ಈ ವಿವರಣೆ ಕೇವಲ ಸಾಮಾನ್ಯ ಆರೋಗ್ಯ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಮಾತ್ರ, ಇದು ವೈದ್ಯಕೀಯ ರೋಗನಿರ್ಣಯ ಅಥವಾ ಔಷಧಿ ಚೀಟಿ ಅಲ್ಲ. ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಗಳು (Reference Range) ಪರೀಕ್ಷಾ ವಿಧಾನ, ವಯಸ್ಸು, ಲಿಂಗ ಮತ್ತು ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯದ ಆಧಾರದ ಮೇಲೆ ಬದಲಾಗುತ್ತವೆ. ಮೌಲ್ಯಗಳು ಮಿತಿಯೊಳಗಿದ್ದರೂ ಈ ಸಾರಾಂಶವು ಸಂಪೂರ್ಣ ಆರೋಗ್ಯವನ್ನು ದೃಢಪಡಿಸುವುದಿಲ್ಲ; ದಯವಿಟ್ಟು ನಿಮ್ಮ ಸಂಪೂರ್ಣ ವರದಿಯನ್ನು ಅರ್ಹ ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ.",
+    "hi": "यह विवरण केवल सामान्य स्वास्थ्य जानकारी और शिक्षा के लिए है, यह कोई चिकित्सीय निदान या दवा का नुस्खा नहीं है। प्रयोगशाला की संदर्भ सीमा (Reference Range) जांच की विधि, उम्र, लिंग और व्यक्तिगत स्वास्थ्य स्थिति के अनुसार बदल सकती है। भले ही मान संदर्भ सीमा के भीतर हों, यह सारांश पूर्ण स्वास्थ्य की पुष्टि नहीं करता; कृपया अपनी पूरी रिपोर्ट योग्य डॉक्टर को दिखाएं।"
+  },
+  "parameters": {
+    "Hemoglobin": {
+      "standard_name": "Hemoglobin",
+      "abbreviations": ["Hb", "Hgb"],
+      "category": "Complete Blood Count (CBC)",
+      "critical_low": 7.0,
+      "critical_high": 20.0,
+      "translations": {
+        "en": {
+          "localized_name": "Hemoglobin (Hb)",
+          "what_it_measures": "Hemoglobin (Hb) measures the oxygen-carrying protein inside your red blood cells.",
+          "meaning": "It shows how effectively blood can transport oxygen from the lungs to tissues and organs across the body.",
+          "general_interpretation": {
+            "within": "Your recorded value is within the reference range printed on this laboratory report.",
+            "below": "A lower-than-reference value can commonly be seen with low iron stores, nutritional deficiencies, recent blood loss, or benign individual variations.",
+            "above": "A higher-than-reference value can sometimes occur with dehydration, high-altitude adaptation, smoking, or other non-urgent factors.",
+            "unknown_range": "Because no printed reference range was extracted for this report, compare the number against the paper report from your laboratory."
+          },
+          "single_abnormal_note": "A single value outside the reference range does not automatically indicate a serious blood condition; hydration level, lab technique, or temporary dietary changes can affect a reading.",
+          "precautions_and_consultation": "Discuss persistent low or high readings with a qualified doctor, especially if you experience fatigue, dizziness, shortness of breath, or weakness."
+        },
+        "kn": {
+          "localized_name": "ಹಿಮೋಗ್ಲೋಬಿನ್ (Hemoglobin - Hb)",
+          "what_it_measures": "ಹಿಮೋಗ್ಲೋಬಿನ್ (Hemoglobin / Hb) ನಿಮ್ಮ ಕೆಂಪು ರಕ್ತ ಕಣಗಳಲ್ಲಿರುವ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುವ ಪ್ರೋಟೀನ್ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಶ್ವಾಸಕೋಶದಿಂದ ದೇಹದ ಎಲ್ಲಾ ಅಂಗಾಂಶಗಳಿಗೆ ರಕ್ತವು ಎಷ್ಟು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಆಮ್ಲಜನಕವನ್ನು ತಲುಪಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಇದು ತೋರಿಸುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ದಾಖಲಾದ ಮೌಲ್ಯವು ಈ ಪ್ರಯೋಗಾಲಯ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿಸಲಾದ ಉಲ್ಲೇಖ ಮಿತಿಯ (Reference Range) ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಕಬ್ಬಿಣಾಂಶದ ಕೊರತೆ, ಪೋಷಕಾಂಶಗಳ ಕೊರತೆ, ಇತ್ತೀಚಿನ ರಕ್ತನಷ್ಟ ಅಥವಾ ತಾತ್ಕಾಲಿಕ ದೈಹಿಕ ಬದಲಾವಣೆಗಳಿಂದ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು.",
+            "above": "ಹೆಚ್ಚಿನ ಮೌಲ್ಯವು ಕೆಲವೊಮ್ಮೆ ದೇಹದಲ್ಲಿ ನೀರಿನ ಕೊರತೆ (Dehydration), ಎತ್ತರದ ಪ್ರದೇಶದ ವಾಸ ಅಥವಾ ಇತರ ಕಾರಣಗಳಿಂದ ಉಂಟಾಗಬಹುದು.",
+            "unknown_range": "ಈ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಉಲ್ಲೇಖ ಮಿತಿ ಲಭ್ಯವಾಗದ ಕಾರಣ, ಮೂಲ ವರದಿಯೊಂದಿಗೆ ಮೌಲ್ಯವನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಒಂದೇ ಒಂದು ಅಸಾಮಾನ್ಯ ಮೌಲ್ಯವು ಗಂಭೀರ ಕಾಯಿಲೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸೂಚಿಸುವುದಿಲ್ಲ; ನೀರು ಕುಡಿಯುವ ಪ್ರಮಾಣ ಅಥವಾ ಆಹಾರದ ವ್ಯತ್ಯಾಸಗಳೂ ಪ್ರಭಾವ ಬೀರಬಹುದು.",
+          "precautions_and_consultation": "ಆಯಾಸ, ತಲೆತಿರುಗುವಿಕೆ, ಉಸಿರಾಟದ ತೊಂದರೆ ಅಥವಾ ದೌರ್ಬಲ್ಯ ಇದ್ದಲ್ಲಿ ಅಥವಾ ಮೌಲ್ಯವು ಮಿತಿಯಿಂದ ಹೊರಗಿದ್ದಲ್ಲಿ ಅರ್ಹ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "हीमोग्लोबिन (Hemoglobin - Hb)",
+          "what_it_measures": "हीमोग्लोबिन (Hemoglobin / Hb) आपकी लाल रक्त कोशिकाओं में मौजूद ऑक्सीजन ले जाने वाले प्रोटीन की मात्रा को मापता है।",
+          "meaning": "यह दर्शाता है कि फेफड़ों से शरीर के अन्य अंगों और ऊतकों तक ऑक्सीजन कितनी अच्छी तरह पहुंचाई जा रही है।",
+          "general_interpretation": {
+            "within": "आपका दर्ज किया गया मान इस लैब रिपोर्ट में छपी संदर्भ सीमा (Reference Range) के भीतर है।",
+            "below": "संदर्भ सीमा से कम मान अक्सर आयरन की कमी, पोषण संबंधी कमी, हाल के रक्तस्राव या सामान्य शारीरिक बदलावों के कारण हो सकता है।",
+            "above": "संदर्भ सीमा से अधिक मान कभी-कभी पानी की कमी (Dehydration), ऊंचाई वाले स्थान या अन्य सामान्य कारणों से देखा जा सकता है।",
+            "unknown_range": "इस रिपोर्ट में छपी हुई संदर्भ सीमा उपलब्ध न होने के कारण, कृपया अपनी मूल लैब रिपोर्ट से मान का मिलान करें।"
+          },
+          "single_abnormal_note": "केवल एक असामान्य मान अपने आप किसी गंभीर बीमारी की पुष्टि नहीं करता; शरीर में पानी का स्तर या अस्थायी कारण भी रिपोर्ट को प्रभावित कर सकते हैं।",
+          "precautions_and_consultation": "यदि मान लगातार सीमा से बाहर रहे या आपको थकान, चक्कर, सांस फूलने या कमजोरी के लक्षण हों, तो योग्य डॉक्टर से सलाह लें।"
+        }
+      }
+    },
+    "WBC": {
+      "standard_name": "WBC",
+      "abbreviations": ["WBC", "TLC", "White Blood Cell Count"],
+      "category": "Complete Blood Count (CBC)",
+      "critical_low": 1500.0,
+      "critical_high": 35000.0,
+      "translations": {
+        "en": {
+          "localized_name": "White Blood Cell Count (WBC / TLC)",
+          "what_it_measures": "WBC measures the total number of white blood cells circulating in your blood.",
+          "meaning": "White blood cells are part of the immune system and help the body respond to infections, inflammation, and physical stress.",
+          "general_interpretation": {
+            "within": "Your WBC count sits within the printed laboratory reference range.",
+            "below": "A lower WBC count may occur during recovery from minor viral illnesses, medication effects, or temporary immune variations.",
+            "above": "A higher WBC count commonly happens when the body responds to mild infections, allergies, physical stress, or inflammation.",
+            "unknown_range": "Printed reference limits were not captured; verify your numeric count directly against your laboratory sheet."
+          },
+          "single_abnormal_note": "WBC counts naturally fluctuate day to day with mild colds, stress, or exercise and do not indicate a diagnosis from a single check.",
+          "precautions_and_consultation": "Consult a qualified doctor if your WBC count stays outside the range or is paired with persistent fever, chills, or unexplained infections."
+        },
+        "kn": {
+          "localized_name": "ಬಿಳಿ ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ (WBC / TLC)",
+          "what_it_measures": "WBC ಪರೀಕ್ಷೆಯು ರಕ್ತದಲ್ಲಿರುವ ಒಟ್ಟು ಬಿಳಿ ರಕ್ತ ಕಣಗಳ (White Blood Cells) ಸಂಖ್ಯೆಯನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಬಿಳಿ ರಕ್ತ ಕಣಗಳು ದೇಹದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯ ಭಾಗವಾಗಿದ್ದು, ಸೋಂಕು ಮತ್ತು ಉರಿಯೂತಗಳ ವಿರುದ್ಧ ಹೋರಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ WBC ಸಂಖ್ಯೆಯು ಪ್ರಯೋಗಾಲಯದ ಮುದ್ರಿತ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಣ್ಣ ವೈರಲ್ ಸೋಂಕಿನಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳುವಾಗ ಅಥವಾ ಕೆಲವು ಔಷಧಿಗಳ ಪ್ರಭಾವದಿಂದ ಕಾಣಿಸಬಹುದು.",
+            "above": "ಹೆಚ್ಚಿನ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯ ಸೋಂಕು, ಅಲರ್ಜಿ, ದೈಹಿಕ ಒತ್ತಡ ಅಥವಾ ಉರಿಯೂತಕ್ಕೆ ದೇಹವು ಪ್ರತಿಕ್ರಿಯಿಸಿದಾಗ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಉಲ್ಲೇಖ ಮಿತಿ ಲಭ್ಯವಿಲ್ಲದ ಕಾರಣ ದಯವಿಟ್ಟು ಮೂಲ ವರದಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಒತ್ತಡ, ಸಣ್ಣ ಶೀತ ಅಥವಾ ದೈಹಿಕ ಶ್ರಮದಿಂದಲೂ WBC ಮೌಲ್ಯ ಬದಲಾಗಬಹುದು; ಒಂದೇ ವರದಿಯಿಂದ ರೋಗವನ್ನು ನಿರ್ಧರಿಸಲಾಗುವುದಿಲ್ಲ.",
+          "precautions_and_consultation": "ನಿರಂತರ ಜ್ವರ, ನಡುಕ ಅಥವಾ ಪದೇ ಪದೇ ಸೋಂಕುಗಳಿದ್ದರೆ ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯುವುದು ಸೂಕ್ತ."
+        },
+        "hi": {
+          "localized_name": "श्वेत रक्त कोशिकाएं (WBC / TLC)",
+          "what_it_measures": "WBC परीक्षण आपके रक्त में मौजूद कुल श्वेत रक्त कोशिकाओं (White Blood Cells) की संख्या को मापता है।",
+          "meaning": "ये कोशिकाएं शरीर की रोग-प्रतिरोधक प्रणाली का हिस्सा हैं जो संक्रमण और सूजन से लड़ने में मदद करती हैं।",
+          "general_interpretation": {
+            "within": "आपकी WBC संख्या लैब द्वारा दी गई संदर्भ सीमा के भीतर है।",
+            "below": "कम WBC संख्या किसी हल्के वायरल संक्रमण से उबरने या कुछ दवाओं के प्रभाव के कारण हो सकती है।",
+            "above": "अधिक WBC संख्या अक्सर सामान्य संक्रमण, एलर्जी, सूजन या शारीरिक तनाव के प्रति शरीर की प्रतिक्रिया के कारण बढ़ सकती है।",
+            "unknown_range": "संदर्भ सीमा उपलब्ध न होने के कारण अपनी मूल रिपोर्ट से मान की तुलना करें।"
+          },
+          "single_abnormal_note": "हल्की सर्दी, तनाव या व्यायाम के कारण भी WBC संख्या बदल सकती है; एक रिपोर्ट से कोई बीमारी तय नहीं होती।",
+          "precautions_and_consultation": "लगातार बुखार, ठंड लगने या मान सीमा से बाहर रहने पर योग्य डॉक्टर से परामर्श करें।"
+        }
+      }
+    },
+    "RBC": {
+      "standard_name": "RBC",
+      "abbreviations": ["RBC", "Red Blood Cell Count"],
+      "category": "Complete Blood Count (CBC)",
+      "translations": {
+        "en": {
+          "localized_name": "Red Blood Cell Count (RBC)",
+          "what_it_measures": "RBC counts the number of red blood cells in a specified volume of blood.",
+          "meaning": "Red blood cells contain hemoglobin and carry oxygen throughout the body.",
+          "general_interpretation": {
+            "within": "Your RBC count falls within the laboratory's printed reference range.",
+            "below": "A lower count may align with mild nutritional deficiencies or reduced red cell production and should be viewed alongside Hemoglobin.",
+            "above": "A slightly elevated count is commonly associated with dehydration or living at higher elevations.",
+            "unknown_range": "Reference range details were missing on extraction; check the printed range on your report."
+          },
+          "single_abnormal_note": "Doctors always interpret RBC alongside Hemoglobin, MCV, and hematocrit rather than as a standalone number.",
+          "precautions_and_consultation": "Share the complete CBC panel with a doctor for an accurate clinical context."
+        },
+        "kn": {
+          "localized_name": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ (RBC)",
+          "what_it_measures": "RBC ಪರೀಕ್ಷೆಯು ನಿಗದಿತ ಪ್ರಮಾಣದ ರಕ್ತದಲ್ಲಿರುವ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ (Red Blood Cells) ಸಂಖ್ಯೆಯನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಹಿಮೋಗ್ಲೋಬಿನ್ ಅನ್ನು ಹೊಂದಿದ್ದು ದೇಹದಾದ್ಯಂತ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುತ್ತವೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ RBC ಸಂಖ್ಯೆ ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಪೋಷಕಾಂಶಗಳ ಕೊರತೆಗೆ ಸಂಬಂಧಿಸಿರಬಹುದು ಮತ್ತು ಇದನ್ನು ಹಿಮೋಗ್ಲೋಬಿನ್ ಮೌಲ್ಯದೊಂದಿಗೆ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+            "above": "ಸ್ವಲ್ಪ ಹೆಚ್ಚಾದ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ನೀರಿನ ಕೊರತೆ ಅಥವಾ ಎತ್ತರದ ಪ್ರದೇಶದ ವಾತಾವರಣದಿಂದ ಕಾಣಿಸಬಹುದು.",
+            "unknown_range": "ಮುದ್ರಿತ ಉಲ್ಲೇಖ ಮಿತಿ ಲಭ್ಯವಿಲ್ಲದ ಕಾರಣ ಮೂಲ ವರದಿಯನ್ನು ಗಮನಿಸಿ."
+          },
+          "single_abnormal_note": "ವೈದ್ಯರು RBC ಮೌಲ್ಯವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನೋಡದೆ ಸಂಪೂರ್ಣ CBC ವರದಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+          "precautions_and_consultation": "ಸರಿಯಾದ ಮಾಹಿತಿಗಾಗಿ ಸಂಪೂರ್ಣ CBC ವರದಿಯನ್ನು ವೈದ್ಯರಿಗೆ ತೋರಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "लाल रक्त कोशिकाएं (RBC)",
+          "what_it_measures": "RBC परीक्षण रक्त की एक निश्चित मात्रा में लाल रक्त कोशिकाओं (Red Blood Cells) की संख्या को मापता है।",
+          "meaning": "ये कोशिकाएं हीमोग्लोबिन की मदद से पूरे शरीर में ऑक्सीजन पहुंचाती हैं।",
+          "general_interpretation": {
+            "within": "आपकी RBC संख्या प्रयोगशाला की संदर्भ सीमा के भीतर है।",
+            "below": "कम मान पोषण संबंधी कमी से जुड़ा हो सकता है और इसे हीमोग्लोबिन के साथ मिलाकर देखा जाता है।",
+            "above": "थोड़ा बढ़ा हुआ मान अक्सर पानी की कमी (Dehydration) या अधिक ऊंचाई वाले स्थान से जुड़ा हो सकता है।",
+            "unknown_range": "संदर्भ सीमा उपलब्ध नहीं होने के कारण मूल प्रिंटेड रिपोर्ट देखें।"
+          },
+          "single_abnormal_note": "डॉक्टर RBC को अकेले नहीं बल्कि हीमोग्लोबिन और पूरी CBC रिपोर्ट के साथ समझते हैं।",
+          "precautions_and_consultation": "सटीक व्याख्या के लिए अपनी पूरी CBC रिपोर्ट डॉक्टर से साझा करें।"
+        }
+      }
+    },
+    "Platelets": {
+      "standard_name": "Platelets",
+      "abbreviations": ["PLT", "Platelet Count"],
+      "category": "Complete Blood Count (CBC)",
+      "critical_low": 50.0,
+      "translations": {
+        "en": {
+          "localized_name": "Platelet Count (Platelets / PLT)",
+          "what_it_measures": "Platelets measures tiny blood cell fragments that help blood clot properly.",
+          "meaning": "Adequate platelet counts help prevent excessive bleeding when small blood vessels are injured.",
+          "general_interpretation": {
+            "within": "Your platelet count is within the reference range printed by the laboratory.",
+            "below": "Mildly reduced platelets frequently occur temporarily during viral fevers or medication changes.",
+            "above": "Higher platelet readings can accompany temporary inflammation, recovery from illness, or low iron levels.",
+            "unknown_range": "Printed range was missing; check your unit (10^3/uL vs lakh/cumm) and range on the original report."
+          },
+          "single_abnormal_note": "Platelet measurements can occasionally clump in sample tubes or fluctuate briefly after viral illnesses, so doctors often verify with a repeat check.",
+          "precautions_and_consultation": "Seek prompt medical care if platelets drop significantly or if you notice unusual bruising, bleeding gums, or nosebleeds."
+        },
+        "kn": {
+          "localized_name": "ಪ್ಲೇಟ್‌ಲೆಟ್ ಸಂಖ್ಯೆ (Platelets / PLT)",
+          "what_it_measures": "ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳು (Platelets) ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಲು ಸಹಾಯ ಮಾಡುವ ರಕ್ತದ ಸೂಕ್ಷ್ಮ ಕಣಗಳ ಸಂಖ್ಯೆಯನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಸಣ್ಣ ಗಾಯಗಳಾದಾಗ ರಕ್ತಸ್ರಾವವನ್ನು ತಡೆಯಲು ಸರಿಯಾದ ಪ್ರಮಾಣದ ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳು ಅಗತ್ಯ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ಪ್ಲೇಟ್‌ಲೆಟ್ ಸಂಖ್ಯೆಯು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ವೈರಲ್ ಜ್ವರ ಅಥವಾ ಕೆಲವು ಔಷಧಿಗಳ ಸಮಯದಲ್ಲಿ ತಾತ್ಕಾಲಿಕವಾಗಿ ಪ್ಲೇಟ್‌ಲೆಟ್ ಸಂಖ್ಯೆ ಕಡಿಮೆಯಾಗಬಹುದು.",
+            "above": "ಸೋಂಕಿನಿಂದ ಚೇತರಿಸಿಕೊಳ್ಳುವಾಗ ಅಥವಾ ಕಬ್ಬಿಣಾಂಶ ಕಡಿಮೆಯಿದ್ದಾಗ ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳು ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮುದ್ರಿತ ಮಿತಿ ಲಭ್ಯವಿಲ್ಲದ ಕಾರಣ ದಯವಿಟ್ಟು ವರದಿಯ ಘಟಕ (Unit) ಮತ್ತು ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಒಮ್ಮೊಮ್ಮೆ ರಕ್ತದ ಮಾದರಿಯಲ್ಲಿ ಕಣಗಳು ಅಂಟಿಕೊಳ್ಳುವುದರಿಂದ ಅಥವಾ ತಾತ್ಕಾಲಿಕ ಜ್ವರದಿಂದ ಮೌಲ್ಯದಲ್ಲಿ ವ್ಯತ್ಯಾಸ ಬರಬಹುದು.",
+          "precautions_and_consultation": "ಪ್ಲೇಟ್‌ಲೆಟ್ ಸಂಖ್ಯೆ ಬಹಳ ಕಡಿಮೆಯಾದಲ್ಲಿ ಅಥವಾ ವಸಡು/ಮೂಗಿನಿಂದ ರಕ್ತಸ್ರಾವ, ಚರ್ಮದ ಮೇಲೆ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ."
+        },
+        "hi": {
+          "localized_name": "प्लेटलेट्स (Platelets / PLT)",
+          "what_it_measures": "प्लेटलेट्स (Platelets) रक्त में मौजूद उन सूक्ष्म कणों की गिनती करता है जो रक्त का थक्का जमाने में मदद करते हैं।",
+          "meaning": "चोट लगने पर अधिक रक्तस्राव रोकने के लिए प्लेटलेट्स का सही स्तर आवश्यक होता है।",
+          "general_interpretation": {
+            "within": "आपका प्लेटलेट काउंट लैब की संदर्भ सीमा के भीतर है।",
+            "below": "वायरल बुखार या कुछ दवाओं के कारण अस्थायी रूप से प्लेटलेट्स कम हो सकते हैं।",
+            "above": "अधिक प्लेटलेट्स कभी-कभी सूजन, संक्रमण से उबरने या आयरन की कमी के कारण हो सकते हैं।",
+            "unknown_range": "संदर्भ सीमा न होने के कारण मूल रिपोर्ट में यूनिट (10^3/uL या lakh/cumm) और सीमा देखें।"
+          },
+          "single_abnormal_note": "सैंपल ट्यूब में कणों के चिपकने या वायरल बुखार के बाद भी मान अस्थायी रूप से बदल सकता है, इसलिए डॉक्टर कभी-कभी दोबारा जांच की सलाह देते हैं।",
+          "precautions_and_consultation": "यदि प्लेटलेट्स बहुत कम हों या त्वचा पर नीले निशान, मसूड़ों या नाक से खून आने लगे, तो तुरंत डॉक्टर से संपर्क करें।"
+        }
+      }
+    },
+    "Fasting Blood Glucose": {
+      "standard_name": "Fasting Blood Glucose",
+      "abbreviations": ["FBS", "Glucose", "Blood Glucose"],
+      "category": "Blood Glucose & Diabetes Screening",
+      "critical_low": 55.0,
+      "critical_high": 300.0,
+      "translations": {
+        "en": {
+          "localized_name": "Fasting Blood Glucose (Blood Sugar / FBS)",
+          "what_it_measures": "Fasting Blood Glucose measures the concentration of sugar (glucose) in your blood after several hours without food.",
+          "meaning": "Glucose is the body's main energy source, regulated primarily by insulin.",
+          "general_interpretation": {
+            "within": "Your recorded glucose value is within the reference range printed on this laboratory report.",
+            "below": "Lower glucose values can happen after extended fasting, skipped meals, intense exercise, or glucose-lowering medicines.",
+            "above": "Higher values can occur when fasting was incomplete, during physical stress or illness, or with reduced insulin sensitivity.",
+            "unknown_range": "Compare your glucose reading and unit (mg/dL vs mmol/L) carefully against the original lab sheet."
+          },
+          "single_abnormal_note": "One elevated or low blood sugar test alone does not diagnose diabetes or hypoglycemia; recent food, sleep, or stress can alter a single test.",
+          "precautions_and_consultation": "Consult a doctor to review fasting status and consider follow-up tests such as HbA1c. Seek urgent care for very high sugar or symptoms of low sugar like shaking, sweating, or confusion."
+        },
+        "kn": {
+          "localized_name": "ಉಪವಾಸದ ರಕ್ತದ ಸಕ್ಕರೆ ಪ್ರಮಾಣ (Fasting Blood Glucose / FBS)",
+          "what_it_measures": "ಉಪವಾಸದ ರಕ್ತದ ಗ್ಲೂಕೋಸ್ (Fasting Blood Glucose) ಆಹಾರ ಸೇವಿಸದ ಅವಧಿಯ ನಂತರ ರಕ್ತದಲ್ಲಿರುವ ಸಕ್ಕರೆಯ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಗ್ಲೂಕೋಸ್ ದೇಹದ ಪ್ರಮುಖ ಶಕ್ತಿಯ ಮೂಲವಾಗಿದ್ದು, ಇನ್ಸುಲಿನ್ ಹಾರ್ಮೋನ್ ಇದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ರಕ್ತದ ಸಕ್ಕರೆ ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ದೀರ್ಘ ಉಪವಾಸ, ಊಟ ಬಿಡುವುದು, ಹೆಚ್ಚು ವ್ಯಾಯಾಮ ಅಥವಾ ಸಕ್ಕರೆ ನಿಯಂತ್ರಕ ಔಷಧಿಗಳಿಂದ ಮೌಲ್ಯ ಕಡಿಮೆಯಾಗಬಹುದು.",
+            "above": "ಉಪವಾಸ ಸರಿಯಾಗಿ ಆಗದಿದ್ದರೆ, ಒತ್ತಡ ಅಥವಾ ಅನಾರೋಗ್ಯದ ಸಮಯದಲ್ಲಿ ಅಥವಾ ಇನ್ಸುಲಿನ್ ಪ್ರತಿರೋಧದಿಂದ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ವರದಿಯ ಘಟಕ (mg/dL ಅಥವಾ mmol/L) ಮತ್ತು ಉಲ್ಲೇಖ ಮಿತಿಯನ್ನು ಮೂಲ ಪ್ರತಿಯಲ್ಲಿ ನೋಡಿ."
+          },
+          "single_abnormal_note": "ಒಂದೇ ಪರೀಕ್ಷೆಯಿಂದ ಮಧುಮೇಹವನ್ನು ದೃಢಪಡಿಸಲಾಗುವುದಿಲ್ಲ; ಆಹಾರ, ನಿದ್ರೆ ಮತ್ತು ಒತ್ತಡವೂ ಮೌಲ್ಯದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ.",
+          "precautions_and_consultation": "ವೈದ್ಯರೊಂದಿಗೆ ಸಮಾಲೋಚಿಸಿ ಮತ್ತು ಅಗತ್ಯವಿದ್ದರೆ HbA1c ಪರೀಕ್ಷೆಯ ಬಗ್ಗೆ ಚರ್ಚಿಸಿ. ಬಹಳ ಕಡಿಮೆ ಅಥವಾ ಬಹಳ ಹೆಚ್ಚಿನ ಸಕ್ಕರೆ ಮಟ್ಟ ಅಥವಾ ನಡುಕ, ಬೆವರು ಕಂಡುಬಂದರೆ ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ."
+        },
+        "hi": {
+          "localized_name": "फास्टिंग ब्लड ग्लूकोज (Fasting Blood Glucose / Sugar)",
+          "what_it_measures": "फास्टिंग ब्लड ग्लूकोज कुछ घंटों तक बिना खाए रहने के बाद रक्त में शुगर (ग्लूकोज) की मात्रा को मापता है।",
+          "meaning": "ग्लूकोज शरीर की ऊर्जा का मुख्य स्रोत है, जिसे इंसुलिन हार्मोन द्वारा नियंत्रित किया जाता है।",
+          "general_interpretation": {
+            "within": "आपका ग्लूकोज स्तर लैब रिपोर्ट की संदर्भ सीमा के भीतर है।",
+            "below": "लंबे समय तक भूखे रहने, भोजन छूटने, अधिक व्यायाम या शुगर की दवा के असर से मान कम हो सकता है।",
+            "above": "पूरी तरह खाली पेट न होने, तनाव, बीमारी या इंसुलिन संवेदनशीलता कम होने पर मान अधिक आ सकता है।",
+            "unknown_range": "मूल रिपोर्ट में यूनिट (mg/dL या mmol/L) और संदर्भ सीमा की जांच करें।"
+          },
+          "single_abnormal_note": "केवल एक बार ब्लड शुगर अधिक या कम आने से डायबिटीज तय नहीं होती; पिछला भोजन, नींद या तनाव भी असर डाल सकते हैं।",
+          "precautions_and_consultation": "सही आकलन और HbA1c जैसी जांच के लिए डॉक्टर से सलाह लें। बहुत अधिक या बहुत कम शुगर, चक्कर, पसीना या भ्रम होने पर तुरंत चिकित्सीय सहायता लें।"
+        }
+      }
+    },
+    "HbA1c": {
+      "standard_name": "HbA1c",
+      "abbreviations": ["HbA1c", "A1c", "Glycated Hemoglobin"],
+      "category": "Blood Glucose & Diabetes Screening",
+      "translations": {
+        "en": {
+          "localized_name": "HbA1c (Glycated Hemoglobin)",
+          "what_it_measures": "HbA1c reflects the percentage of hemoglobin attached to blood sugar over roughly the past 2 to 3 months.",
+          "meaning": "Unlike a single-day sugar check, it reflects your average blood glucose trend over several weeks.",
+          "general_interpretation": {
+            "within": "Your HbA1c percentage lies within the reference range printed on the laboratory report.",
+            "below": "Lower values can occur with lower average glucose levels or certain hemoglobin and red blood cell variations.",
+            "above": "Higher values indicate higher average blood sugar over recent months and warrant discussion with your doctor.",
+            "unknown_range": "Printed range was unavailable; review the percentage range directly with your clinician."
+          },
+          "single_abnormal_note": "Anemia, recent blood transfusions, or red blood cell differences can sometimes affect HbA1c independently of blood sugar.",
+          "precautions_and_consultation": "Discuss HbA1c alongside fasting glucose and your health history with a qualified doctor."
+        },
+        "kn": {
+          "localized_name": "HbA1c (ಗ್ಲೈಕೇಟೆಡ್ ಹಿಮೋಗ್ಲೋಬಿನ್)",
+          "what_it_measures": "HbA1c ಕಳೆದ ಸುಮಾರು 2 ರಿಂದ 3 ತಿಂಗಳುಗಳ ಸರಾಸರಿ ರಕ್ತದ ಸಕ್ಕರೆ ಮಟ್ಟವನ್ನು ಶೇಕಡಾವಾರು ರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.",
+          "meaning": "ಒಂದೇ ದಿನದ ಸಕ್ಕರೆ ಪರೀಕ್ಷೆಗಿಂತ ಭಿನ್ನವಾಗಿ, ಇದು ದೀರ್ಘಕಾಲದ ಸಕ್ಕರೆ ಪ್ರವೃತ್ತಿಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ HbA1c ಪ್ರಮಾಣವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಸರಾಸರಿ ಸಕ್ಕರೆ ಅಥವಾ ಕೆಲವು ಹಿಮೋಗ್ಲೋಬಿನ್ ವ್ಯತ್ಯಾಸಗಳಿಂದ ಕಡಿಮೆ ಮೌಲ್ಯ ಬರಬಹುದು.",
+            "above": "ಹೆಚ್ಚಿನ ಮೌಲ್ಯವು ಕಳೆದ ಕೆಲವು ತಿಂಗಳುಗಳಲ್ಲಿ ಸರಾಸರಿ ಸಕ್ಕರೆ ಮಟ್ಟ ಹೆಚ್ಚಿರುವುದನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+            "unknown_range": "ಮುದ್ರಿತ ಮಿತಿ ಲಭ್ಯವಿಲ್ಲದ ಕಾರಣ ವೈದ್ಯರೊಂದಿಗೆ ಶೇಕಡಾವಾರು ಮೌಲ್ಯವನ್ನು ಚರ್ಚಿಸಿ."
+          },
+          "single_abnormal_note": "ರಕ್ತಹೀನತೆ ಅಥವಾ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ವ್ಯತ್ಯಾಸಗಳು ಸಹ HbA1c ಮೌಲ್ಯದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+          "precautions_and_consultation": "ಸರಿಯಾದ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ HbA1c ಮತ್ತು ಉಪವಾಸದ ಸಕ್ಕರೆ ವರದಿಯನ್ನು ವೈದ್ಯರಿಗೆ ತೋರಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "HbA1c (ग्लाइकेटेड हीमोग्लोबिन)",
+          "what_it_measures": "HbA1c पिछले लगभग 2 से 3 महीनों के दौरान रक्त में शुगर के औसत स्तर का प्रतिशत मापता है।",
+          "meaning": "एक दिन की शुगर जांच के विपरीत, यह कई हफ्तों के औसत ब्लड शुगर रुझान को दर्शाता है।",
+          "general_interpretation": {
+            "within": "आपका HbA1c प्रतिशत लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम औसत शुगर या लाल रक्त कोशिकाओं में कुछ बदलावों के कारण मान कम हो सकता है।",
+            "above": "अधिक मान पिछले कुछ महीनों में औसत ब्लड शुगर अधिक रहने का संकेत दे सकता है।",
+            "unknown_range": "संदर्भ सीमा न होने के कारण अपने डॉक्टर से इसकी समीक्षा करें।"
+          },
+          "single_abnormal_note": "एनीमिया या लाल रक्त कोशिकाओं से जुड़े बदलाव कभी-कभी शुगर से अलग HbA1c को प्रभावित कर सकते हैं।",
+          "precautions_and_consultation": "अपने डॉक्टर से HbA1c और फास्टिंग शुगर दोनों रिपोर्ट्स पर चर्चा करें।"
+        }
+      }
+    },
+    "Serum Creatinine": {
+      "standard_name": "Serum Creatinine",
+      "abbreviations": ["Creatinine"],
+      "category": "Kidney Function",
+      "critical_high": 3.0,
+      "translations": {
+        "en": {
+          "localized_name": "Serum Creatinine",
+          "what_it_measures": "Serum Creatinine measures a normal waste product created by muscle activity that is filtered out by the kidneys.",
+          "meaning": "Doctors use creatinine to help assess how efficiently the kidneys are filtering blood.",
+          "general_interpretation": {
+            "within": "Your creatinine level is within the laboratory's printed reference range.",
+            "below": "Lower values are commonly related to lower muscle mass and are generally less concerning, though your doctor will interpret context.",
+            "above": "Higher values can occur temporarily from dehydration, heavy exercise, high-protein intake, medications, or changes in kidney filtration.",
+            "unknown_range": "No reference range was extracted; verify your unit (mg/dL vs umol/L) and lab range on the original document."
+          },
+          "single_abnormal_note": "Hydration, recent vigorous exercise, or certain medicines can raise creatinine briefly without permanent kidney problems.",
+          "precautions_and_consultation": "Discuss elevated creatinine with a doctor promptly, especially if accompanied by swelling, reduced urine output, or high blood pressure."
+        },
+        "kn": {
+          "localized_name": "ಸೀರಮ್ ಕ್ರಿಯೇಟಿನೈನ್ (Serum Creatinine)",
+          "what_it_measures": "ಕ್ರಿಯೇಟಿನೈನ್ ಸ್ನಾಯುಗಳ ಚಟುವಟಿಕೆಯಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ಮತ್ತು ಮೂತ್ರಪಿಂಡಗಳಿಂದ (Kidneys) ಶೋಧಿಸಲ್ಪಡುವ ತ್ಯಾಜ್ಯ ಪದಾರ್ಥದ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಮೂತ್ರಪಿಂಡಗಳು ರಕ್ತವನ್ನು ಎಷ್ಟು ಸಮರ್ಥವಾಗಿ ಶೋಧಿಸುತ್ತಿವೆ ಎಂಬುದನ್ನು ಅರಿಯಲು ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ಕ್ರಿಯೇಟಿನೈನ್ ಮಟ್ಟವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಕಡಿಮೆ ಸ್ನಾಯು ದ್ರವ್ಯರಾಶಿಗೆ ಸಂಬಂಧಿಸಿರಬಹುದು.",
+            "above": "ನೀರಿನ ಕೊರತೆ, ತೀವ್ರ ವ್ಯಾಯಾಮ, ಕೆಲವು ಔಷಧಿಗಳು ಅಥವಾ ಮೂತ್ರಪಿಂಡದ ಶೋಧನೆಯ ಬದಲಾವಣೆಯಿಂದ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಘಟಕ (mg/dL ಅಥವಾ umol/L) ಮತ್ತು ಉಲ್ಲೇಖ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ದೇಹದಲ್ಲಿ ನೀರಿನ ಕೊರತೆ ಅಥವಾ ತೀವ್ರ ವ್ಯಾಯಾಮದಿಂದ ತಾತ್ಕಾಲಿಕವಾಗಿ ಕ್ರಿಯೇಟಿನೈನ್ ಹೆಚ್ಚಾಗಬಹುದು.",
+          "precautions_and_consultation": "ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಿದ್ದರೆ ಅಥವಾ ಕಾಲು/ಮುಖದಲ್ಲಿ ಊತ, ಮೂತ್ರ ವಿಸರ್ಜನೆ ಕಡಿಮೆಯಾಗುವಿಕೆ ಇದ್ದರೆ ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "सीरम क्रिएटिनिन (Serum Creatinine)",
+          "what_it_measures": "सीरम क्रिएटिनिन मांसपेशियों की गतिविधि से बनने वाले एक सामान्य अपशिष्ट पदार्थ को मापता है, जिसे गुर्दे (Kidneys) छानकर बाहर निकालते हैं।",
+          "meaning": "यह समझने में मदद करता है कि गुर्दे रक्त को कितनी कुशलता से साफ कर रहे हैं।",
+          "general_interpretation": {
+            "within": "आपका क्रिएटिनिन स्तर लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम मान अक्सर कम मांसपेशियों से जुड़ा हो सकता है, हालांकि डॉक्टर आपकी स्थिति के अनुसार मूल्यांकन करते हैं।",
+            "above": "पानी की कमी, भारी व्यायाम, कुछ दवाओं या गुर्दे की कार्यप्रणाली में बदलाव के कारण मान बढ़ सकता है।",
+            "unknown_range": "कृपया अपनी मूल रिपोर्ट में यूनिट (mg/dL या umol/L) और संदर्भ सीमा की जांच करें।"
+          },
+          "single_abnormal_note": "कम पानी पीने या हाल के भारी व्यायाम से भी क्रिएटिनिन अस्थायी रूप से बढ़ सकता है; इसका अर्थ हमेशा स्थायी बीमारी नहीं होता।",
+          "precautions_and_consultation": "यदि मान बढ़ा हुआ है या सूजन, पेशाब कम आना या हाई ब्लड प्रेशर हो, तो तुरंत डॉक्टर से मिलें।"
+        }
+      }
+    },
+    "Total Cholesterol": {
+      "standard_name": "Total Cholesterol",
+      "abbreviations": ["Cholesterol"],
+      "category": "Lipid Profile",
+      "translations": {
+        "en": {
+          "localized_name": "Total Cholesterol",
+          "what_it_measures": "Total Cholesterol measures the overall amount of cholesterol circulating in your blood, including HDL and LDL components.",
+          "meaning": "It provides an overview of blood lipid levels alongside HDL, LDL, and triglycerides.",
+          "general_interpretation": {
+            "within": "Your total cholesterol measurement is within the reference range printed on your report.",
+            "below": "Lower values are often normal; very low readings can sometimes reflect diet or metabolic factors.",
+            "above": "Higher values can be influenced by diet, genetics, or thyroid and metabolic health, and are best evaluated alongside HDL, LDL, and triglycerides.",
+            "unknown_range": "Reference limits were missing; review your printed lipid target with your clinician."
+          },
+          "single_abnormal_note": "Total cholesterol alone cannot show whether the increase comes from protective HDL or LDL cholesterol.",
+          "precautions_and_consultation": "Review the full lipid panel with a qualified doctor who considers blood pressure, family history, and age."
+        },
+        "kn": {
+          "localized_name": "ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ (Total Cholesterol)",
+          "what_it_measures": "ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ರಕ್ತದಲ್ಲಿರುವ HDL ಮತ್ತು LDL ಸೇರಿದಂತೆ ಒಟ್ಟು ಕೊಬ್ಬಿನ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ರಕ್ತದ ಕೊಬ್ಬಿನ ಮಟ್ಟದ ಸಾಮಾನ್ಯ ಚಿತ್ರಣವನ್ನು ಇದು ನೀಡುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಆತಂಕಕಾರಿಯಲ್ಲದಿದ್ದರೂ ವೈದ್ಯಕೀಯ ಸಂದರ್ಭ ಮುಖ್ಯವಾಗುತ್ತದೆ.",
+            "above": "ಹೆಚ್ಚಿನ ಮೌಲ್ಯವು ಆಹಾರ, ಆನುವಂಶಿಕತೆ ಅಥವಾ ಚಯಾಪಚಯದ ಪ್ರಭಾವದಿಂದ ಉಂಟಾಗಬಹುದು; ಇದನ್ನು HDL ಮತ್ತು LDL ಜೊತೆ ನೋಡಬೇಕು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಹೆಚ್ಚಿದ್ದರೆ ಅದು HDL ನಿಂದಲೋ ಅಥವಾ LDL ನಿಂದಲೋ ಎಂಬುದನ್ನು ಪ್ರತ್ಯೇಕ ಪರೀಕ್ಷೆಗಳು ತಿಳಿಸುತ್ತವೆ.",
+          "precautions_and_consultation": "ಸಂಪೂರ್ಣ ಲಿಪಿಡ್ ಪ್ರೊಫೈಲ್ ವರದಿಯನ್ನು ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "टोटल कोलेस्ट्रॉल (Total Cholesterol)",
+          "what_it_measures": "टोटल कोलेस्ट्रॉल रक्त में मौजूद कुल कोलेस्ट्रॉल (जिसमें HDL और LDL दोनों शामिल हैं) की मात्रा को मापता है।",
+          "meaning": "यह रक्त में लिपिड स्तर का एक समग्र दृश्य देता है।",
+          "general_interpretation": {
+            "within": "आपका टोटल कोलेस्ट्रॉल लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम मान अक्सर सामान्य होता है, फिर भी डॉक्टर पूरी रिपोर्ट के संदर्भ में देखते हैं।",
+            "above": "अधिक मान खान-पान, आनुवंशिक कारणों या मेटाबॉलिज्म से प्रभावित हो सकता है; इसे HDL और LDL के साथ समझना जरूरी है।",
+            "unknown_range": "संदर्भ सीमा उपलब्ध नहीं होने के कारण अपनी मूल रिपोर्ट देखें।"
+          },
+          "single_abnormal_note": "केवल टोटल कोलेस्ट्रॉल से यह पता नहीं चलता कि बढ़ोतरी अच्छे HDL से है या LDL से।",
+          "precautions_and_consultation": "पूरी लिपिड प्रोफाइल रिपोर्ट के साथ योग्य डॉक्टर से सलाह लें।"
+        }
+      }
+    },
+    "LDL Cholesterol": {
+      "standard_name": "LDL Cholesterol",
+      "abbreviations": ["LDL", "LDL-C"],
+      "category": "Lipid Profile",
+      "translations": {
+        "en": {
+          "localized_name": "LDL Cholesterol",
+          "what_it_measures": "LDL Cholesterol measures low-density lipoprotein cholesterol in the blood.",
+          "meaning": "When elevated over long periods, excess LDL can contribute to cholesterol buildup inside blood vessel walls.",
+          "general_interpretation": {
+            "within": "Your recorded LDL level is within the laboratory's printed range.",
+            "below": "Lower LDL levels generally reflect lower cardiovascular lipid load.",
+            "above": "Higher LDL levels can result from dietary patterns, genetics, or metabolic factors and may prompt lifestyle discussion with your doctor.",
+            "unknown_range": "No reference range was extracted; confirm target goals with your doctor."
+          },
+          "single_abnormal_note": "Healthy LDL targets vary considerably based on individual cardiovascular risk factors, so one number is interpreted in context.",
+          "precautions_and_consultation": "Consult your doctor to determine appropriate heart-health goals based on your overall profile."
+        },
+        "kn": {
+          "localized_name": "ಎಲ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ (LDL Cholesterol)",
+          "what_it_measures": "LDL ಕೊಲೆಸ್ಟ್ರಾಲ್ ರಕ್ತದಲ್ಲಿರುವ ಕಡಿಮೆ-ಸಾಂದ್ರತೆಯ ಲಿಪೊಪ್ರೋಟೀನ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ದೀರ್ಘಕಾಲದವರೆಗೆ LDL ಹೆಚ್ಚಿದ್ದರೆ ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳಲ್ಲಿ ಕೊಬ್ಬು ಸಂಗ್ರಹವಾಗಲು ಕಾರಣವಾಗಬಹುದು.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ LDL ಮಟ್ಟವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ LDL ಮಟ್ಟವು ಸಾಮಾನ್ಯವಾಗಿ ಅನುಕೂಲಕರ ಲಿಪಿಡ್ ಸ್ಥಿತಿಯನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+            "above": "ಹೆಚ್ಚಿನ LDL ಮೌಲ್ಯವು ಆಹಾರ ಪದ್ಧತಿ ಅಥವಾ ಆನುವಂಶಿಕ ಅಂಶಗಳಿಂದ ಬರಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಸೂಕ್ತ LDL ಗುರಿಯು ಪ್ರತಿಯೊಬ್ಬರ ವಯಸ್ಸು ಮತ್ತು ಆರೋಗ್ಯ ಅಪಾಯಗಳ ಆಧಾರದ ಮೇಲೆ ಬದಲಾಗುತ್ತದೆ.",
+          "precautions_and_consultation": "ವೈದ್ಯರೊಂದಿಗೆ ಸಮಾಲೋಚಿಸಿ ಜೀವನಶೈಲಿ ಮತ್ತು ಹೃದಯ ಆರೋಗ್ಯ ಸಲಹೆ ಪಡೆಯಿರಿ."
+        },
+        "hi": {
+          "localized_name": "एलडीएल कोलेस्ट्रॉल (LDL Cholesterol)",
+          "what_it_measures": "LDL कोलेस्ट्रॉल रक्त में कम घनत्व वाले लिपोप्रोटीन कोलेस्ट्रॉल की मात्रा मापता है।",
+          "meaning": "लंबे समय तक LDL अधिक रहने से रक्त वाहिकाओं की दीवारों में कोलेस्ट्रॉल जमा हो सकता है।",
+          "general_interpretation": {
+            "within": "आपका LDL स्तर लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम LDL स्तर सामान्यतः कम लिपिड भार को दर्शाता है।",
+            "above": "अधिक LDL मान खान-पान या आनुवंशिक कारणों से हो सकता है।",
+            "unknown_range": "संदर्भ सीमा न होने के कारण अपने डॉक्टर से लक्ष्य स्तर की जानकारी लें।"
+          },
+          "single_abnormal_note": "हर व्यक्ति के लिए सही LDL लक्ष्य उसकी उम्र और समग्र स्वास्थ्य जोखिम के अनुसार अलग होता है।",
+          "precautions_and_consultation": "हृदय स्वास्थ्य और जीवनशैली से जुड़े मार्गदर्शन के लिए डॉक्टर से बात करें।"
+        }
+      }
+    },
+    "HDL Cholesterol": {
+      "standard_name": "HDL Cholesterol",
+      "abbreviations": ["HDL", "HDL-C"],
+      "category": "Lipid Profile",
+      "translations": {
+        "en": {
+          "localized_name": "HDL Cholesterol",
+          "what_it_measures": "HDL Cholesterol measures high-density lipoprotein cholesterol in the blood.",
+          "meaning": "HDL helps transport excess cholesterol back to the liver for processing, so healthy levels are considered supportive.",
+          "general_interpretation": {
+            "within": "Your HDL reading falls within the laboratory's printed range.",
+            "below": "Lower HDL levels are often associated with physical inactivity, smoking, or metabolic patterns.",
+            "above": "Higher HDL readings are generally favorable, though interpreted alongside total cholesterol, LDL, and triglycerides.",
+            "unknown_range": "Reference range was not captured; verify printed thresholds on your original report."
+          },
+          "single_abnormal_note": "HDL should always be reviewed as part of the full lipid panel rather than in isolation.",
+          "precautions_and_consultation": "Discuss regular activity and balanced nutrition guidance with a qualified doctor."
+        },
+        "kn": {
+          "localized_name": "ಎಚ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ (HDL Cholesterol)",
+          "what_it_measures": "HDL ಕೊಲೆಸ್ಟ್ರಾಲ್ ರಕ್ತದಲ್ಲಿರುವ ಹೆಚ್ಚಿನ-ಸಾಂದ್ರತೆಯ ಲಿಪೊಪ್ರೋಟೀನ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಹೆಚ್ಚುವರಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಯಕೃತ್ತಿಗೆ ಮರಳಿ ಸಾಗಿಸಲು HDL ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ HDL ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ದೈಹಿಕ ಚಟುವಟಿಕೆ ಅಥವಾ ಚಯಾಪಚಯದ ಕಾರಣಗಳಿಂದ HDL ಕಡಿಮೆಯಾಗಬಹುದು.",
+            "above": "ಹೆಚ್ಚಿನ HDL ಸಾಮಾನ್ಯವಾಗಿ ಒಳ್ಳೆಯ ಲಕ್ಷಣವಾಗಿದ್ದರೂ ಇತರ ಲಿಪಿಡ್ ಅಂಶಗಳೊಂದಿಗೆ ನೋಡಲಾಗುತ್ತದೆ.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "HDL ಮೌಲ್ಯವನ್ನು ಸಂಪೂರ್ಣ ಲಿಪಿಡ್ ವರದಿಯೊಂದಿಗೆ ಮಾತ್ರ ಅರ್ಥೈಸಲಾಗುತ್ತದೆ.",
+          "precautions_and_consultation": "ಸಮತೋಲಿತ ಆಹಾರ ಮತ್ತು ವ್ಯಾಯಾಮದ ಕುರಿತು ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ."
+        },
+        "hi": {
+          "localized_name": "एचडीएल कोलेस्ट्रॉल (HDL Cholesterol)",
+          "what_it_measures": "HDL कोलेस्ट्रॉल रक्त में उच्च घनत्व वाले लिपोप्रोटीन कोलेस्ट्रॉल को मापता है।",
+          "meaning": "HDL अतिरिक्त कोलेस्ट्रॉल को वापस लिवर तक ले जाने में मदद करता है।",
+          "general_interpretation": {
+            "within": "आपका HDL स्तर लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम शारीरिक गतिविधि या मेटाबॉलिक कारणों से HDL कम हो सकता है।",
+            "above": "अधिक HDL सामान्यतः सहायक माना जाता है, लेकिन इसे पूरी लिपिड रिपोर्ट के साथ देखा जाता है।",
+            "unknown_range": "मूल रिपोर्ट में छपी हुई संदर्भ सीमा की जांच करें।"
+          },
+          "single_abnormal_note": "HDL की व्याख्या हमेशा पूरी लिपिड प्रोफाइल के साथ की जाती है।",
+          "precautions_and_consultation": "स्वस्थ जीवनशैली और रिपोर्ट की व्याख्या के लिए डॉक्टर से परामर्श करें।"
+        }
+      }
+    },
+    "Triglycerides": {
+      "standard_name": "Triglycerides",
+      "abbreviations": ["TG"],
+      "category": "Lipid Profile",
+      "translations": {
+        "en": {
+          "localized_name": "Triglycerides (TG)",
+          "what_it_measures": "Triglycerides measure a type of circulating blood fat derived from dietary energy and stored body fat.",
+          "meaning": "Your body uses triglycerides for energy between meals.",
+          "general_interpretation": {
+            "within": "Your triglyceride value sits within the printed laboratory range.",
+            "below": "Lower triglycerides are generally not concerning unless accompanied by unexplained weight loss.",
+            "above": "Non-fasting blood draws, refined carbohydrates, sugary drinks, alcohol, or metabolic factors commonly raise triglycerides.",
+            "unknown_range": "Reference range missing; verify whether the sample was fasting on your lab sheet."
+          },
+          "single_abnormal_note": "Triglyceride values rise sharply right after meals, so an elevated value on a non-fasting sample is very common.",
+          "precautions_and_consultation": "Confirm fasting conditions with your clinician and discuss persistent elevation with a doctor."
+        },
+        "kn": {
+          "localized_name": "ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು (Triglycerides - TG)",
+          "what_it_measures": "ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು ರಕ್ತದಲ್ಲಿರುವ ಶಕ್ತಿಗಾಗಿ ಬಳಸುವ ಒಂದು ಬಗೆಯ ಕೊಬ್ಬಿನ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಊಟದ ನಡುವೆ ದೇಹವು ಶಕ್ತಿಗಾಗಿ ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳನ್ನು ಬಳಸುತ್ತದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ಟ್ರೈಗ್ಲಿಸರೈಡ್ ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಸಮಸ್ಯೆಯಲ್ಲ.",
+            "above": "ಉಪವಾಸವಿಲ್ಲದೆ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿದಾಗ, ಸಿಹಿ ಅಥವಾ ಕೊಬ್ಬಿನ ಆಹಾರದ ನಂತರ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮಿತಿಯನ್ನು ಮತ್ತು ಉಪವಾಸ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಊಟ ಮಾಡಿದ ತಕ್ಷಣ ಟ್ರೈಗ್ಲಿಸರೈಡ್ ಮಟ್ಟ ಏರುವುದರಿಂದ ಒಂದೇ ಅಸಾಮಾನ್ಯ ಮೌಲ್ಯದಿಂದ ಆತಂಕಪಡುವ ಅಗತ್ಯವಿಲ್ಲ.",
+          "precautions_and_consultation": "ವರದಿಯು ಉಪವಾಸದಲ್ಲಿ ಮಾಡಿದ್ದೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಂಡು ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "ट्राइग्लिसराइड्स (Triglycerides - TG)",
+          "what_it_measures": "ट्राइग्लिसराइड्स रक्त में मौजूद एक प्रकार के वसा (फैट) की मात्रा मापते हैं।",
+          "meaning": "शरीर भोजन के बीच ऊर्जा के लिए ट्राइग्लिसराइड्स का उपयोग करता है।",
+          "general_interpretation": {
+            "within": "आपका ट्राइग्लिसराइड मान लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम मान सामान्यतः चिंता का विषय नहीं होता।",
+            "above": "खाली पेट न होने, मीठे खाद्य पदार्थ या मेटाबॉलिक कारणों से ट्राइग्लिसराइड्स बढ़ सकते हैं।",
+            "unknown_range": "मूल रिपोर्ट में सीमा और खाली पेट जांच की स्थिति देखें।"
+          },
+          "single_abnormal_note": "भोजन करने के तुरंत बाद ट्राइग्लिसराइड का स्तर बढ़ जाता है, इसलिए केवल एक बार अधिक आने से बीमारी तय नहीं होती।",
+          "precautions_and_consultation": "खाली पेट की जांच और उचित मार्गदर्शन के लिए डॉक्टर से बात करें।"
+        }
+      }
+    },
+    "Vitamin D": {
+      "standard_name": "Vitamin D",
+      "abbreviations": ["25-OH Vitamin D", "Vitamin D3"],
+      "category": "Vitamins & Minerals",
+      "translations": {
+        "en": {
+          "localized_name": "Vitamin D (25-OH Vitamin D)",
+          "what_it_measures": "Vitamin D measures circulating 25-hydroxyvitamin D stored in the body.",
+          "meaning": "Vitamin D supports calcium absorption, bone strength, muscle function, and immune health.",
+          "general_interpretation": {
+            "within": "Your Vitamin D level is within the reference range printed on the report.",
+            "below": "Lower Vitamin D levels are very common when sunlight exposure or dietary intake is limited.",
+            "above": "Higher values usually reflect excessive high-dose supplementation over time.",
+            "unknown_range": "Printed range was unavailable; check the unit (ng/mL vs nmol/L) on your report."
+          },
+          "single_abnormal_note": "Low Vitamin D is extremely common across indoor lifestyles and does not indicate an acute emergency.",
+          "precautions_and_consultation": "Ask a doctor or pharmacist before starting or adjusting Vitamin D supplements so any supplementation is tailored safely."
+        },
+        "kn": {
+          "localized_name": "ವಿಟಮಿನ್ ಡಿ (Vitamin D / 25-OH Vitamin D)",
+          "what_it_measures": "ವಿಟಮಿನ್ ಡಿ ಪರೀಕ್ಷೆಯು ದೇಹದಲ್ಲಿ ಸಂಗ್ರಹವಾಗಿರುವ 25-ಹೈಡ್ರಾಕ್ಸಿ ವಿಟಮಿನ್ ಡಿ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಕ್ಯಾಲ್ಸಿಯಂ ಹೀರಿಕೊಳ್ಳುವಿಕೆ, ಮೂಳೆಗಳ ಬಲ ಮತ್ತು ಸ್ನಾಯುಗಳ ಆರೋಗ್ಯಕ್ಕೆ ವಿಟಮಿನ್ ಡಿ ಸಹಕಾರಿಯಾಗಿದೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ವಿಟಮಿನ್ ಡಿ ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಸೂರ್ಯನ ಬೆಳಕಿನ ಕೊರತೆ ಅಥವಾ ಆಹಾರದಲ್ಲಿ ವಿಟಮಿನ್ ಡಿ ಕಡಿಮೆಯಿದ್ದಾಗ ಮೌಲ್ಯ ಕಡಿಮೆಯಾಗುವುದು ಬಹಳ ಸಾಮಾನ್ಯ.",
+            "above": "ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ಸಪ್ಲಿಮೆಂಟ್‌ಗಳನ್ನು ದೀರ್ಘಕಾಲ ಸೇವಿಸಿದಾಗ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಘಟಕ (ng/mL ಅಥವಾ nmol/L) ಮತ್ತು ಮಿತಿಯನ್ನು ನೋಡಿ."
+          },
+          "single_abnormal_note": "ಕಡಿಮೆ ವಿಟಮಿನ್ ಡಿ ಮಟ್ಟವು ಸಾಮಾನ್ಯ ಜೀವನಶೈಲಿಯಲ್ಲಿ ಬಹಳಷ್ಟು ಜನರಲ್ಲಿ ಕಾಣಸಿಗುತ್ತದೆ ಮತ್ತು ತುರ್ತು ಕಾಯಿಲೆಯಲ್ಲ.",
+          "precautions_and_consultation": "ಯಾವುದೇ ವಿಟಮಿನ್ ಡಿ ಸಪ್ಲಿಮೆಂಟ್ ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ."
+        },
+        "hi": {
+          "localized_name": "विटामिन डी (Vitamin D / 25-OH Vitamin D)",
+          "what_it_measures": "विटामिन डी परीक्षण शरीर में मौजूद 25-हाइड्रॉक्सी विटामिन डी के स्तर को मापता है।",
+          "meaning": "विटामिन डी कैल्शियम के अवशोषण, हड्डियों की मजबूती और मांसपेशियों के कार्य में मदद करता है।",
+          "general_interpretation": {
+            "within": "आपका विटामिन डी स्तर लैब की संदर्भ सीमा के भीतर है।",
+            "below": "धूप में कम रहने या आहार में कमी के कारण विटामिन डी कम होना बहुत सामान्य है।",
+            "above": "अधिक मान अक्सर लंबे समय तक अधिक सप्लीमेंट लेने से हो सकता है।",
+            "unknown_range": "मूल रिपोर्ट में यूनिट (ng/mL या nmol/L) और संदर्भ सीमा देखें।"
+          },
+          "single_abnormal_note": "विटामिन डी की कमी इनडोर जीवनशैली में बहुत आम है और यह किसी अचानक गंभीर संकट का संकेत नहीं है।",
+          "precautions_and_consultation": "कोई भी विटामिन डी सप्लीमेंट शुरू करने या बदलने से पहले डॉक्टर या फार्मासिस्ट से सलाह लें।"
+        }
+      }
+    },
+    "TSH": {
+      "standard_name": "TSH",
+      "abbreviations": ["TSH", "Thyroid Stimulating Hormone"],
+      "category": "Thyroid Profile",
+      "critical_high": 20.0,
+      "translations": {
+        "en": {
+          "localized_name": "TSH (Thyroid Stimulating Hormone)",
+          "what_it_measures": "TSH measures a pituitary hormone that signals the thyroid gland how actively to make thyroid hormones.",
+          "meaning": "Thyroid hormones regulate metabolism, energy levels, heart rate, and body temperature.",
+          "general_interpretation": {
+            "within": "Your TSH reading is within the reference range printed by the laboratory.",
+            "below": "A lower TSH value can occur when thyroid hormone levels are higher or during temporary non-thyroid illnesses or medication adjustments.",
+            "above": "A higher TSH value often prompts checking free T4 and T3 to see whether thyroid hormone output is underactive or transiently elevated.",
+            "unknown_range": "No reference range was captured; compare your TSH value with the original lab sheet."
+          },
+          "single_abnormal_note": "TSH levels can fluctuate temporarily with acute illness, sleep changes, or biotin/medication timing, so clinicians look at free T4 and repeat values.",
+          "precautions_and_consultation": "Review TSH alongside T3/T4 with a qualified doctor before changing any thyroid plan."
+        },
+        "kn": {
+          "localized_name": "ಟಿಎಸ್‌ಎಚ್ (TSH - Thyroid Stimulating Hormone)",
+          "what_it_measures": "TSH ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಪಿಟ್ಯುಟರಿ ಹಾರ್ಮೋನ್ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್‌ಗಳು ದೇಹದ ಶಕ್ತಿ, ಚಯಾಪಚಯ ಮತ್ತು ಹೃದಯ ಬಡಿತವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತವೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ TSH ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್ ಹೆಚ್ಚಾದಾಗ ಅಥವಾ ತಾತ್ಕಾಲಿಕ ಅನಾರೋಗ್ಯ/ಔಷಧಿ ಬದಲಾವಣೆಯಿಂದ TSH ಕಡಿಮೆಯಾಗಬಹುದು.",
+            "above": "TSH ಹೆಚ್ಚಾದಾಗ ಸಾಮಾನ್ಯವಾಗಿ T3 ಮತ್ತು T4 ಪರೀಕ್ಷೆಗಳೊಂದಿಗೆ ಥೈರಾಯ್ಡ್ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಅನಾರೋಗ್ಯ, ನಿದ್ರೆಯ ಕೊರತೆ ಅಥವಾ ಔಷಧಿ ಸಮಯದಿಂದ ತಾತ್ಕಾಲಿಕವಾಗಿ TSH ಬದಲಾಗಬಹುದು.",
+          "precautions_and_consultation": "TSH ಜೊತೆಗೆ T3/T4 ವರದಿಯನ್ನು ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "टीएसएच (TSH - Thyroid Stimulating Hormone)",
+          "what_it_measures": "TSH पिट्यूटरी ग्रंथि के उस हार्मोन को मापता है जो थायरॉइड ग्रंथि को नियंत्रित करता है।",
+          "meaning": "थायरॉइड हार्मोन शरीर की ऊर्जा, मेटाबॉलिज्म और हृदय गति को संतुलित रखते हैं।",
+          "general_interpretation": {
+            "within": "आपका TSH मान लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम TSH कभी-कभी अधिक थायरॉइड हार्मोन, अस्थायी बीमारी या दवा की मात्रा के कारण हो सकता है।",
+            "above": "अधिक TSH होने पर डॉक्टर थायरॉइड स्थिति समझने के लिए T3 और T4 की जांच साथ में देखते हैं।",
+            "unknown_range": "अपनी मूल प्रिंटेड रिपोर्ट में संदर्भ सीमा देखें।"
+          },
+          "single_abnormal_note": "तनाव, तीव्र बीमारी या दवा के समय के कारण भी TSH अस्थायी रूप से बदल सकता है।",
+          "precautions_and_consultation": "किसी भी बदलाव के लिए योग्य डॉक्टर से TSH और T3/T4 रिपोर्ट पर परामर्श करें।"
+        }
+      }
+    },
+    "ALT (SGPT)": {
+      "standard_name": "ALT (SGPT)",
+      "abbreviations": ["ALT", "SGPT"],
+      "category": "Liver Function",
+      "translations": {
+        "en": {
+          "localized_name": "ALT / SGPT (Alanine Aminotransferase)",
+          "what_it_measures": "ALT (SGPT) measures an enzyme concentrated primarily in liver cells.",
+          "meaning": "Mild shifts help doctors assess liver cell stress alongside other liver function markers.",
+          "general_interpretation": {
+            "within": "Your ALT (SGPT) level falls within the printed laboratory reference range.",
+            "below": "Lower ALT values are generally expected and not typically a clinical concern.",
+            "above": "Temporary ALT increases can be seen with fatty liver patterns, medications, herbal supplements, viral infections, or intense muscle workouts.",
+            "unknown_range": "Reference range missing; verify printed bounds on the laboratory report."
+          },
+          "single_abnormal_note": "Mild enzyme fluctuations frequently improve once temporary factors like medications or strenuous workouts settle.",
+          "precautions_and_consultation": "Consult a doctor if ALT remains elevated or is accompanied by yellowing of eyes/skin, dark urine, or abdominal pain."
+        },
+        "kn": {
+          "localized_name": "ಎಎಲ್‌ಟಿ / ಎಸ್‌ಜಿಪಿಟಿ (ALT / SGPT)",
+          "what_it_measures": "ALT (SGPT) ಪ್ರಮುಖವಾಗಿ ಯಕೃತ್ತಿನ (Liver) ಜೀವಕೋಶಗಳಲ್ಲಿರುವ ಕಿಣ್ವದ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ಯಕೃತ್ತಿನ ಆರೋಗ್ಯ ಮತ್ತು ಜೀವಕೋಶಗಳ ಮೇಲಿನ ಒತ್ತಡವನ್ನು ಅರಿಯಲು ವೈದ್ಯರು ಇದನ್ನು ಬಳಸುತ್ತಾರೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ ALT (SGPT) ಮೌಲ್ಯವು ಪ್ರಯೋಗಾಲಯದ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಆತಂಕಕಾರಿಯಲ್ಲ.",
+            "above": "ಕೊಬ್ಬಿನ ಯಕೃತ್ತು (Fatty liver), ಕೆಲವು ಔಷಧಿಗಳು, ವೈರಲ್ ಸೋಂಕು ಅಥವಾ ತೀವ್ರ ವ್ಯಾಯಾಮದಿಂದ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+          },
+          "single_abnormal_note": "ಸಣ್ಣ ಪ್ರಮಾಣದ ಏರಿಳಿತಗಳು ತಾತ್ಕಾಲಿಕವಾಗಿರಬಹುದು ಮತ್ತು ವೈದ್ಯಕೀಯ ಕಾರಣಗಳನ್ನು ನಿವಾರಿಸಿದಾಗ ಸಾಮಾನ್ಯವಾಗಬಹುದು.",
+          "precautions_and_consultation": "ಮೌಲ್ಯ ನಿರಂತರ ಹೆಚ್ಚಿದ್ದರೆ ಅಥವಾ ಕಣ್ಣು/ಚರ್ಮ ಹಳದಿಯಾಗುವುದು, ಹೊಟ್ಟೆ ನೋವು ಇದ್ದಲ್ಲಿ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ."
+        },
+        "hi": {
+          "localized_name": "एएलटी / एसजीपीटी (ALT / SGPT)",
+          "what_it_measures": "ALT (SGPT) मुख्य रूप से लिवर की कोशिकाओं में पाए जाने वाले एक एंजाइम के स्तर को मापता है।",
+          "meaning": "यह अन्य लिवर जांचों के साथ लिवर पर किसी दबाव या सूजन को समझने में मदद करता है।",
+          "general_interpretation": {
+            "within": "आपका ALT (SGPT) स्तर लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम मान सामान्यतः किसी समस्या का संकेत नहीं होता।",
+            "above": "फैटी लिवर, कुछ दवाएं, सप्लीमेंट्स, वायरल संक्रमण या भारी व्यायाम अस्थायी रूप से ALT बढ़ा सकते हैं।",
+            "unknown_range": "मूल रिपोर्ट में छपी हुई संदर्भ सीमा देखें।"
+          },
+          "single_abnormal_note": "हल्का बढ़ा हुआ एंजाइम अक्सर अस्थायी होता है और जीवनशैली या दवा की समीक्षा के बाद सामान्य हो सकता है।",
+          "precautions_and_consultation": "यदि मान लगातार अधिक रहे या पीलिया, गहरे रंग का पेशाब या पेट दर्द हो, तो डॉक्टर से संपर्क करें।"
+        }
+      }
+    },
+    "AST (SGOT)": {
+      "standard_name": "AST (SGOT)",
+      "abbreviations": ["AST", "SGOT"],
+      "category": "Liver Function",
+      "translations": {
+        "en": {
+          "localized_name": "AST / SGOT (Aspartate Aminotransferase)",
+          "what_it_measures": "AST (SGOT) measures an enzyme found in the liver, muscles, and heart tissue.",
+          "meaning": "Doctors interpret AST together with ALT to evaluate whether an enzyme rise comes from liver or muscle activity.",
+          "general_interpretation": {
+            "within": "Your AST (SGOT) measurement is within the printed laboratory range.",
+            "below": "Low AST levels are typically clinically unremarkable.",
+            "above": "Temporary increases can occur after heavy exercise, muscle strain, medications, or liver inflammation.",
+            "unknown_range": "Reference range missing; verify the printed limits on your report."
+          },
+          "single_abnormal_note": "Because AST is also present in skeletal muscles, intense exercise shortly before a blood draw can elevate it temporarily.",
+          "precautions_and_consultation": "Review AST alongside ALT and medical history with your doctor."
+        },
+        "kn": {
+          "localized_name": "ಎಎಸ್‌ಟಿ / ಎಸ್‌ಜಿಒಟಿ (AST / SGOT)",
+          "what_it_measures": "AST (SGOT) ಯಕೃತ್ತು, ಸ್ನಾಯುಗಳು ಮತ್ತು ಹೃದಯದ ಅಂಗಾಂಶಗಳಲ್ಲಿರುವ ಕಿಣ್ವದ ಮಟ್ಟವನ್ನು ಅಳೆಯುತ್ತದೆ.",
+          "meaning": "ವೈದ್ಯರು ALT ಜೊತೆಗೆ AST ಅನ್ನು ನೋಡಿ ಕಿಣ್ವದ ಬದಲಾವಣೆ ಯಕೃತ್ತು ಅಥವಾ ಸ್ನಾಯುಗಳಿಂದ ಬಂದಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+          "general_interpretation": {
+            "within": "ನಿಮ್ಮ AST (SGOT) ಮೌಲ್ಯವು ಉಲ್ಲೇಖ ಮಿತಿಯ ಒಳಗಿದೆ.",
+            "below": "ಕಡಿಮೆ ಮೌಲ್ಯವು ಸಾಮಾನ್ಯವಾಗಿ ಸಮಸ್ಯೆಯನ್ನು ಸೂಚಿಸುವುದಿಲ್ಲ.",
+            "above": "ತೀವ್ರ ವ್ಯಾಯಾಮ, ಸ್ನಾಯು ನೋವು, ಔಷಧಿಗಳು ಅಥವಾ ಯಕೃತ್ತಿನ ಉರಿಯೂತದಿಂದ ಮೌಲ್ಯ ಹೆಚ್ಚಾಗಬಹುದು.",
+            "unknown_range": "ಮೂಲ ವರದಿಯಲ್ಲಿ ಮಿತಿಯನ್ನು ನೋಡಿ."
+          },
+          "single_abnormal_note": "ರಕ್ತ ಪರೀಕ್ಷೆಗೆ ಮುನ್ನ ಹೆಚ್ಚು ವ್ಯಾಯಾಮ ಮಾಡಿದರೂ AST ಮೌಲ್ಯ ತಾತ್ಕಾಲಿಕವಾಗಿ ಹೆಚ್ಚಾಗಬಹುದು.",
+          "precautions_and_consultation": "ALT ಜೊತೆಗೆ AST ವರದಿಯನ್ನು ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ."
+        },
+        "hi": {
+          "localized_name": "एएसटी / एसजीओटी (AST / SGOT)",
+          "what_it_measures": "AST (SGOT) लिवर, मांसपेशियों और हृदय के ऊतकों में पाए जाने वाले एक एंजाइम को मापता है।",
+          "meaning": "डॉक्टर ALT के साथ AST को देखकर यह समझते हैं कि बदलाव लिवर से जुड़ा है या मांसपेशियों की गतिविधि से।",
+          "general_interpretation": {
+            "within": "आपका AST (SGOT) मान लैब की संदर्भ सीमा के भीतर है।",
+            "below": "कम AST स्तर सामान्यतः चिंता का कारण नहीं होता।",
+            "above": "भारी व्यायाम, मांसपेशियों में खिंचाव, कुछ दवाएं या लिवर की सूजन AST को अस्थायी रूप से बढ़ा सकती हैं।",
+            "unknown_range": "मूल रिपोर्ट पर छपी संदर्भ सीमा जांचें।"
+          },
+          "single_abnormal_note": "चूंकि AST मांसपेशियों में भी होता है, इसलिए जांच से पहले कठिन व्यायाम से भी यह बढ़ सकता है।",
+          "precautions_and_consultation": "ALT और पूरे स्वास्थ्य विवरण के साथ डॉक्टर से सलाह लें।"
+        }
+      }
+    }
+  }
+}

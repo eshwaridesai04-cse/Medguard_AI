@@ -1,0 +1,280 @@
+{
+  "kb_version": "pf-guide-v1.0.0",
+  "last_reviewed": "2026-12-21",
+  "sources": [
+    "MedlinePlus (U.S. National Library of Medicine) - Patient Health Education",
+    "World Health Organization (WHO) - Primary Care & Nutrition Guidance",
+    "National Health Portal (India) / MoHFW - Common Chronic Conditions"
+  ],
+  "conditions": {
+    "hypothyroidism": {
+      "label": "Hypothyroidism (Underactive Thyroid)",
+      "illustration_key": "thyroid",
+      "body_system": "Thyroid gland (small butterfly-shaped gland at the front of your neck)",
+      "match_keywords": ["hypothyroid", "underactive thyroid", "low thyroid"],
+      "test_triggers": ["tsh"],
+      "high_triggers": ["tsh"],
+      "low_triggers": ["t3", "t4", "free t4", "ft4"],
+      "simple_overview": "Think of your thyroid gland like your body's energy thermostat. In hypothyroidism, it runs a little too slowly and makes less hormone than your body needs. When that happens, many daily functions — like energy, warmth, and digestion — slow down gently.",
+      "how_it_affects_body": "Your cells use thyroid hormone to turn food into energy. With less hormone around, you may feel slower, cooler, or more tired than usual.",
+      "common_symptoms": [
+        { "symptom": "Feeling unusually tired", "explanation": "Your cells receive a slower 'energy signal', so everyday tasks can feel heavier." },
+        { "symptom": "Feeling cold more easily", "explanation": "A slower body engine produces slightly less warmth than usual." },
+        { "symptom": "Dry skin or hair changes", "explanation": "Slower cell turnover can make skin feel drier and hair look thinner." },
+        { "symptom": "Mild weight gain or constipation", "explanation": "Your metabolism and digestion move at a slightly slower pace." }
+      ],
+      "treatment_info": [
+        "Doctors often treat hypothyroidism by gently replacing the missing thyroid hormone with a daily tablet.",
+        "The goal is simply to bring your energy thermostat back to a comfortable, balanced level.",
+        "Always take any prescribed tablet exactly as your doctor directs, and never change or stop the dose on your own."
+      ],
+      "food_lifestyle": [
+        { "category": "Food", "tip": "Eat balanced meals with fruits, vegetables, whole grains, and regular protein." },
+        { "category": "Medicine Spacing", "tip": "If you take thyroid medicine, ask your doctor about spacing it away from iron, calcium, or coffee so it absorbs properly." },
+        { "category": "Lifestyle", "tip": "Gentle daily walking, stretching, and steady sleep support your energy levels." },
+        { "category": "No Extremes", "tip": "Most everyday foods are fine in normal amounts — avoid strict food bans unless your doctor advises one." }
+      ],
+      "follow_up": "Regular blood checks help your doctor see how well your thyroid is responding. Follow the testing interval your treating doctor recommends (repeat TSH checks are common).",
+      "outlook": "Hypothyroidism is usually very manageable with regular medical care, steady habits, and follow-up blood tests. Many people feel much more energetic once their levels are balanced with their doctor's guidance.",
+      "final_message": "Seeing a thyroid number outside the range can feel worrying, but take a deep breath. With a calm conversation with your doctor and simple regular checks, thyroid balance is something millions of people manage smoothly every day."
+    },
+    "hyperthyroidism": {
+      "label": "Hyperthyroidism (Overactive Thyroid)",
+      "illustration_key": "thyroid",
+      "body_system": "Thyroid gland (front of your neck)",
+      "match_keywords": ["hyperthyroid", "overactive thyroid", "high thyroid"],
+      "test_triggers": ["tsh"],
+      "low_triggers": ["tsh"],
+      "high_triggers": ["t3", "t4", "free t4", "ft4"],
+      "simple_overview": "If the thyroid gland is your body's energy thermostat, hyperthyroidism means the dial is turned up too high. Your gland makes more thyroid hormone than your body needs, which speeds many body processes up.",
+      "how_it_affects_body": "Extra hormone tells your heart, muscles, and digestion to work faster than normal — like a car engine idling at a high speed.",
+      "common_symptoms": [
+        { "symptom": "Fast or pounding heartbeat", "explanation": "Extra thyroid hormone makes the heart beat quicker than usual." },
+        { "symptom": "Feeling warm or sweating more", "explanation": "A faster body engine generates extra heat." },
+        { "symptom": "Restlessness or poor sleep", "explanation": "Your nervous system can feel 'revved up', making it harder to relax." },
+        { "symptom": "Unplanned weight loss", "explanation": "Your body burns through food energy faster than normal." }
+      ],
+      "treatment_info": [
+        "Depending on the cause, doctors may recommend medicines that calm hormone production or other targeted treatments.",
+        "Treatment focuses on safely bringing your body's speed back into a comfortable balance.",
+        "Do not start, stop, or adjust prescribed medicines without speaking with your doctor."
+      ],
+      "food_lifestyle": [
+        { "category": "Caffeine", "tip": "Limiting strong coffee, energy drinks, or excess tea may help ease jitters and a racing pulse." },
+        { "category": "Nutrition", "tip": "Choose balanced meals with protein, calcium-rich foods, and plenty of water." },
+        { "category": "Rest", "tip": "Calm evening routines and regular sleep give your body time to recharge." },
+        { "category": "Iodine Check", "tip": "Avoid high-dose iodine or seaweed supplements unless your doctor approves them." }
+      ],
+      "follow_up": "Your doctor will guide when to repeat thyroid blood tests so treatment stays safe and steady.",
+      "outlook": "Hyperthyroidism can usually be well managed with proper medical care and regular monitoring. Seek prompt medical help if you ever notice chest pain, severe shortness of breath, or a very fast heartbeat.",
+      "final_message": "You are not alone in figuring this out. Bring this summary to your doctor so you can review the full picture together and plan gentle next steps."
+    },
+    "diabetes": {
+      "label": "Diabetes / High Blood Sugar",
+      "illustration_key": "glucose",
+      "body_system": "Pancreas and how your body uses glucose (blood sugar) for energy",
+      "match_keywords": ["diabetes", "prediabetes", "high blood sugar", "hyperglycemia"],
+      "test_triggers": ["glucose", "blood glucose", "fasting glucose", "hba1c", "sugar"],
+      "high_triggers": ["glucose", "blood glucose", "fasting glucose", "hba1c", "sugar"],
+      "low_triggers": [],
+      "simple_overview": "Glucose is the main fuel your body gets from food. A hormone called insulin acts like a key that lets glucose enter your cells. When blood sugar stays high, it usually means your body does not have enough insulin or the key is not working smoothly.",
+      "how_it_affects_body": "When sugar stays in the bloodstream instead of moving into cells, energy can feel low and, over long periods, high sugar can put extra stress on blood vessels, eyes, kidneys, and nerves.",
+      "common_symptoms": [
+        { "symptom": "Feeling very thirsty", "explanation": "Your body tries to wash away extra sugar through urine, which makes you need more water." },
+        { "symptom": "Frequent urination", "explanation": "Your kidneys work harder to filter out extra glucose from your blood." },
+        { "symptom": "Low energy or fatigue", "explanation": "Even when sugar is in the blood, your cells may not be getting enough fuel." },
+        { "symptom": "Slow-healing cuts or blurred vision", "explanation": "Long-term high sugar can gently affect tiny blood vessels and fluid balance." }
+      ],
+      "treatment_info": [
+        "Doctors choose a care plan based on your overall health — often combining food habits, movement, and sometimes blood-sugar medicines.",
+        "Every medicine has a specific job, such as helping your body respond better to insulin.",
+        "Never skip, double, or change prescribed sugar medicines or insulin without your doctor's advice."
+      ],
+      "food_lifestyle": [
+        { "category": "Balanced Plate", "tip": "Fill half your plate with non-starchy vegetables, one quarter with protein, and one quarter with whole grains." },
+        { "category": "Steady Meals", "tip": "Eating regular meals helps avoid sudden blood-sugar spikes and dips." },
+        { "category": "Daily Movement", "tip": "A brisk 20–30 minute walk after meals helps your muscles use blood sugar naturally." },
+        { "category": "Sweet Drinks", "tip": "Swap sugary sodas and sweetened juices for water, buttermilk, or unsweetened tea." }
+      ],
+      "follow_up": "Repeat blood sugar or HbA1c tests help your doctor track your 3-month average. Follow the schedule your doctor recommends.",
+      "outlook": "Blood sugar conditions can be managed very effectively with steady habits, regular check-ups, and the right medical plan. One slightly high reading alone does not mean a serious complication.",
+      "final_message": "Small daily choices make a big difference for blood sugar. Stay encouraged, keep track of your trends here in MedGuard, and review these results warmly with your doctor."
+    },
+    "anaemia": {
+      "label": "Anaemia (Low Hemoglobin / Red Blood Cells)",
+      "illustration_key": "blood",
+      "body_system": "Blood and oxygen-carrying red blood cells",
+      "match_keywords": ["anaemia", "anemia", "low hemoglobin", "iron deficiency"],
+      "test_triggers": ["hemoglobin", "haemoglobin", "rbc", "hematocrit"],
+      "high_triggers": [],
+      "low_triggers": ["hemoglobin", "haemoglobin", "rbc", "hematocrit"],
+      "simple_overview": "Hemoglobin is the protein inside your red blood cells that works like a delivery truck carrying oxygen from your lungs to the rest of your body. Anaemia means your body has fewer red blood cells or less hemoglobin than usual.",
+      "how_it_affects_body": "When fewer oxygen delivery trucks are on the road, your muscles and brain receive a little less oxygen, which can leave you feeling tired or short of breath during effort.",
+      "common_symptoms": [
+        { "symptom": "Tiredness or weakness", "explanation": "Muscles need steady oxygen to make energy." },
+        { "symptom": "Pale skin or inner eyelids", "explanation": "Hemoglobin gives blood its healthy red colour." },
+        { "symptom": "Dizziness when standing up", "explanation": "Your brain notices brief dips in oxygen delivery." },
+        { "symptom": "Shortness of breath on stairs", "explanation": "Your lungs and heart work slightly harder to move oxygen." }
+      ],
+      "treatment_info": [
+        "Treatment depends on why hemoglobin is low — doctors first look for causes like low iron, vitamin B12, folate, or other reasons.",
+        "If iron or vitamin supplements are prescribed, take them only as your doctor directs so levels stay safe.",
+        "Do not start high-dose iron pills on your own before a doctor checks your blood."
+      ],
+      "food_lifestyle": [
+        { "category": "Iron-Rich Foods", "tip": "Include spinach, lentils (dal), beans, chickpeas, dates, eggs, or lean meats as suits your diet." },
+        { "category": "Vitamin C Pair", "tip": "Eating lemon, orange, amla, or tomato alongside plant iron foods helps your body absorb iron better." },
+        { "category": "Tea/Coffee Timing", "tip": "Try to enjoy tea or coffee a little apart from main meals, as they can slow iron absorption." },
+        { "category": "Rest & Pacing", "tip": "Listen to your body and pace heavy workouts until your doctor clears your recovery." }
+      ],
+      "follow_up": "A repeat hemoglobin or complete blood count (CBC) helps confirm whether levels are improving. Follow your treating doctor's timing.",
+      "outlook": "Many common causes of anaemia improve steadily once the exact reason is found and treated with medical guidance.",
+      "final_message": "Feeling tired can be frustrating, and a blood test gives you a helpful clue. Review these numbers with your doctor so you can rebuild your strength safely."
+    },
+    "high_cholesterol": {
+      "label": "High Cholesterol (Lipid Imbalance)",
+      "illustration_key": "heart",
+      "body_system": "Heart and blood vessels (circulatory system)",
+      "match_keywords": ["cholesterol", "hyperlipidemia", "dyslipidemia", "high ldl"],
+      "test_triggers": ["cholesterol", "total cholesterol", "ldl", "hdl", "triglycerides"],
+      "high_triggers": ["cholesterol", "total cholesterol", "ldl", "triglycerides"],
+      "low_triggers": ["hdl"],
+      "simple_overview": "Cholesterol is a waxy fat your body actually needs in small amounts to build cells. Think of LDL as 'heavy traffic' that can stick to blood vessel walls over time, while HDL acts like a 'cleanup crew' that carries extra cholesterol away.",
+      "how_it_affects_body": "High LDL or triglycerides usually cause no noticeable feeling day to day, but over many years they can gradually narrow blood vessels and affect heart health.",
+      "common_symptoms": [
+        { "symptom": "Usually no symptoms at all", "explanation": "Most people feel completely normal even when cholesterol is elevated, which is why routine blood tests are so helpful." }
+      ],
+      "treatment_info": [
+        "Doctors look at your full heart-health picture (age, blood pressure, sugar, family history) before deciding on lifestyle changes alone or medicine.",
+        "Commonly used medicines help your liver lower LDL cholesterol gently to protect blood vessels.",
+        "Never stop or change prescribed cholesterol medicine without discussing it with your doctor."
+      ],
+      "food_lifestyle": [
+        { "category": "Heart-Healthy Fibre", "tip": "Oats, barley, beans, apples, and vegetables help carry extra cholesterol out of the body." },
+        { "category": "Healthy Fats", "tip": "Use nuts, seeds, olive/mustard oil, or fish in place of frequent deep-fried foods and trans fats." },
+        { "category": "Active Routine", "tip": "Regular walking, cycling, or swimming supports higher protective HDL cholesterol." },
+        { "category": "Smoking Avoidance", "tip": "Avoiding tobacco smoke helps keep blood vessels flexible and protected." }
+      ],
+      "follow_up": "Repeat lipid profile tests help you and your doctor see how well your food, movement, or treatment plan is working.",
+      "outlook": "Cholesterol levels are often very responsive to steady daily habits and medical care when needed. Catching it early is a positive step for long-term heart health.",
+      "final_message": "Think of this test result as helpful early information rather than bad news. You have great tools — simple meals, regular walks, and your doctor's advice — to keep your heart well cared for."
+    },
+    "kidney_related": {
+      "label": "Kidney Function Concern",
+      "illustration_key": "kidney",
+      "body_system": "Kidneys (natural waste and fluid filters)",
+      "match_keywords": ["kidney", "renal", "creatinine", "urea", "egfr"],
+      "test_triggers": ["creatinine", "urea", "egfr", "bun"],
+      "high_triggers": ["creatinine", "urea", "bun"],
+      "low_triggers": ["egfr"],
+      "simple_overview": "Your kidneys act like two quiet water-filtering machines working day and night to clean waste out of your blood and balance fluids and salts. Tests like creatinine help doctors check how smoothly those filters are running.",
+      "how_it_affects_body": "A single high creatinine or slightly lower eGFR can sometimes happen simply from temporary dehydration or heavy exercise — not always long-term kidney disease. Doctors check trends over time.",
+      "common_symptoms": [
+        { "symptom": "Often no early symptoms", "explanation": "Mild filter changes rarely cause discomfort at first." },
+        { "symptom": "Swelling in ankles or puffiness around eyes", "explanation": "If fluid balance shifts, extra water may linger in soft tissues." },
+        { "symptom": "Changes in urine amount or colour", "explanation": "Kidneys directly control how much water and waste leaves your body." }
+      ],
+      "treatment_info": [
+        "Care focuses on protecting the kidneys — such as controlling blood pressure, blood sugar, and hydration.",
+        "Always check with a doctor or pharmacist before taking painkillers like NSAIDs (e.g., ibuprofen), as some medicines can stress the kidneys.",
+        "Never change prescribed blood-pressure or kidney medicines without your doctor's advice."
+      ],
+      "food_lifestyle": [
+        { "category": "Hydration", "tip": "Drink clean water regularly unless your doctor has advised a specific fluid limit." },
+        { "category": "Salt Awareness", "tip": "Cutting back on very salty packaged foods eases strain on kidneys and blood pressure." },
+        { "category": "Painkiller Caution", "tip": "Avoid frequent over-the-counter anti-inflammatory painkillers without medical advice." },
+        { "category": "Balanced Diet", "tip": "Eat fresh, minimally processed foods; ask your doctor before restricting potassium or protein." }
+      ],
+      "follow_up": "Repeat kidney function tests help confirm whether a number was temporary (like dehydration) or a lasting trend.",
+      "outlook": "Many kidney-related changes can be slowed or managed very effectively when caught early and monitored with a doctor.",
+      "final_message": "One lab number never tells the whole story on its own. Share this with your doctor so they can check hydration, repeat the test if needed, and guide you calmly."
+    },
+    "liver_related": {
+      "label": "Liver Function Concern",
+      "illustration_key": "liver",
+      "body_system": "Liver (your body's main processing and detox centre)",
+      "match_keywords": ["liver", "hepatic", "bilirubin", "alt", "ast", "sgpt", "sgot", "alp", "ggt"],
+      "test_triggers": ["alt", "ast", "sgpt", "sgot", "bilirubin", "alp", "ggt", "albumin"],
+      "high_triggers": ["alt", "ast", "sgpt", "sgot", "bilirubin", "alp", "ggt"],
+      "low_triggers": ["albumin"],
+      "simple_overview": "Your liver works like a busy chemistry workshop — it helps digest food, stores energy, breaks down medicines, and clears natural waste. Liver enzyme tests (like ALT/AST) check if liver cells are slightly irritated or working overtime.",
+      "how_it_affects_body": "Mild enzyme rises are common and can happen from temporary viral bugs, certain medicines, fatty liver, or heavy meals. They do not automatically mean permanent damage.",
+      "common_symptoms": [
+        { "symptom": "Often no symptoms for mild changes", "explanation": "The liver usually stays quiet unless irritation is more pronounced." },
+        { "symptom": "Fatigue or mild right upper belly discomfort", "explanation": "A stressed liver can leave energy lower or feel slightly heavy." },
+        { "symptom": "Yellowing of eyes/skin or dark urine", "explanation": "When bilirubin builds up, seek prompt medical evaluation." }
+      ],
+      "treatment_info": [
+        "Doctors look for the exact reason behind elevated liver enzymes — such as fatty liver, medicines, viral causes, or alcohol.",
+        "Always ask a doctor or pharmacist before taking extra painkillers, herbal remedies, or supplements, since the liver processes them.",
+        "Never stop prescribed medication without checking with your treating doctor."
+      ],
+      "food_lifestyle": [
+        { "category": "Fresh Whole Foods", "tip": "Choose vegetables, fruits, pulses, whole grains, and light cooking oils." },
+        { "category": "Alcohol Pause", "tip": "Avoiding alcohol gives your liver the best chance to rest and recover." },
+        { "category": "Steady Activity", "tip": "Gentle regular exercise helps reduce fat buildup in the liver." },
+        { "category": "Supplement Check", "tip": "Skip unverified herbal tonics or excess protein powders unless approved by a doctor." }
+      ],
+      "follow_up": "Repeat liver function tests help confirm whether enzymes return smoothly to normal. Follow your doctor's timeline.",
+      "outlook": "The liver has a remarkable ability to heal when irritation is caught early and addressed calmly with your doctor.",
+      "final_message": "An elevated liver enzyme is a helpful nudge to check in with your doctor — not a reason to panic. Small gentle habits support liver recovery very well."
+    },
+    "vitamin_deficiency": {
+      "label": "Vitamin Deficiency (e.g., Vitamin D / B12)",
+      "illustration_key": "vitamin",
+      "body_system": "Bones, nerves, muscles, and immune support",
+      "match_keywords": ["vitamin d", "vitamin b12", "vitamin deficiency", "folate"],
+      "test_triggers": ["vitamin d", "vitamin b12", "b12", "folate"],
+      "high_triggers": [],
+      "low_triggers": ["vitamin d", "vitamin b12", "b12", "folate"],
+      "simple_overview": "Vitamins act like tiny spark plugs that help your bones, nerves, and energy systems run smoothly. Low Vitamin D or B12 is very common, especially when people spend most of their day indoors or eat mostly plant-based diets.",
+      "how_it_affects_body": "Low Vitamin D can leave bones and muscles feeling achy, while low Vitamin B12 can affect energy levels and nerve comfort.",
+      "common_symptoms": [
+        { "symptom": "Tiredness or low energy", "explanation": "Your body relies on B12 and Vitamin D for steady cell energy." },
+        { "symptom": "Body aches or bone tenderness", "explanation": "Vitamin D helps your body absorb calcium for strong bones and muscles." },
+        { "symptom": "Tingling in hands or feet", "explanation": "Vitamin B12 helps protect the outer covering of your nerves." }
+      ],
+      "treatment_info": [
+        "Doctors typically confirm which exact vitamin is low before suggesting a safe supplement plan.",
+        "Taking unnecessary high-dose vitamins without lab proof can cause side effects — always confirm with your doctor or pharmacist."
+      ],
+      "food_lifestyle": [
+        { "category": "Morning Sunlight", "tip": "Brief gentle morning sunlight exposure helps your skin naturally produce Vitamin D." },
+        { "category": "Nutritious Foods", "tip": "Include dairy/fortified foods, eggs, mushrooms, leafy greens, and pulses as fits your diet." },
+        { "category": "Balanced Meals", "tip": "Combining protein and healthy fats helps absorb fat-soluble vitamins like Vitamin D." }
+      ],
+      "follow_up": "Your doctor can let you know when to recheck vitamin levels to confirm they have returned to a healthy range.",
+      "outlook": "Vitamin deficiencies are among the most common and easily addressable findings on routine blood tests.",
+      "final_message": "Good news — low vitamin levels are very common and usually simple to restore safely with your doctor's advice."
+    },
+    "blood_pressure": {
+      "label": "Blood Pressure Concern",
+      "illustration_key": "heart",
+      "body_system": "Heart and blood vessels (arterial pressure)",
+      "match_keywords": ["blood pressure", "hypertension", "bp", "systolic", "diastolic"],
+      "test_triggers": ["blood pressure", "systolic", "diastolic", "bp"],
+      "high_triggers": ["blood pressure", "systolic", "diastolic", "bp"],
+      "low_triggers": ["blood pressure", "systolic", "diastolic", "bp"],
+      "simple_overview": "Blood pressure measures how strongly blood pushes against the walls of your blood vessels as your heart pumps — similar to gentle water pressure in a garden hose. One reading can jump simply from stress, rushing, or caffeine.",
+      "how_it_affects_body": "When pressure stays high over a long time, the heart and blood vessels work a little harder than they need to. Checking multiple calm readings gives a much clearer picture.",
+      "common_symptoms": [
+        { "symptom": "Usually no noticeable symptoms", "explanation": "High blood pressure often stays silent, so regular calm checks matter." },
+        { "symptom": "Occasional headache or dizziness", "explanation": "Can sometimes accompany high or very low readings, though many everyday causes exist too." }
+      ],
+      "treatment_info": [
+        "Doctors usually confirm blood pressure over several calm visits or home readings before deciding on treatment.",
+        "Daily habits and, when needed, blood-pressure medicines help protect the heart, brain, and kidneys.",
+        "Never stop or change prescribed blood-pressure tablets suddenly without speaking to your doctor."
+      ],
+      "food_lifestyle": [
+        { "category": "Lower Salt", "tip": "Reducing excess table salt and salty snacks helps relax blood-vessel pressure." },
+        { "category": "Daily Movement", "tip": "Regular walking, yoga, or gentle exercise supports healthier pressure over time." },
+        { "category": "Stress & Sleep", "tip": "Deep breathing, calm sleep, and short breaks help steady daily pressure." },
+        { "category": "Proper Checking", "tip": "Sit quietly for 5 minutes with feet flat before measuring blood pressure." }
+      ],
+      "follow_up": "Keep a simple log of calm readings to share at your next clinic visit. Seek urgent care (112 in India) for chest pain, sudden weakness, trouble speaking, or severe shortness of breath.",
+      "outlook": "Blood pressure responds very well to steady daily habits, calm monitoring, and proper medical guidance.",
+      "final_message": "One elevated reading does not define your health. Measure calmly, stay gentle with yourself, and review the pattern with your doctor."
+    }
+  }
+}

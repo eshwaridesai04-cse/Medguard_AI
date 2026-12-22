@@ -1,0 +1,33 @@
+{
+    "dataset": "hcvdat0.csv",
+    "target": "Category",
+    "features": [
+        "Age",
+        "Sex",
+        "ALB",
+        "ALP",
+        "ALT",
+        "AST",
+        "BIL",
+        "CHE",
+        "CHOL",
+        "CREA",
+        "GGT",
+        "PROT"
+    ],
+    "algorithms": {
+        "LogisticRegression": {
+            "accuracy": 0.926829268292683,
+            "macro_f1": 0.7330735930735932,
+            "balanced_accuracy": 0.8439875389408099
+        },
+        "RandomForest": {
+            "accuracy": 0.9512195121951219,
+            "macro_f1": 0.5999663299663299,
+            "balanced_accuracy": 0.5866666666666667
+        }
+    },
+    "selected_model": "LogisticRegression",
+    "selection_metric": "macro_f1",
+    "random_state": 42
+}

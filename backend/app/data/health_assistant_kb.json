@@ -1,0 +1,464 @@
+{
+  "kb_version": "ha-kb-v1.1.0",
+  "last_reviewed": "2026-12-18",
+  "assistant_persona": "Medi – Your Health Assistant",
+  "sources": [
+    "World Health Organization (WHO) - Primary Health Care & Patient Self-Care Educational Guidance",
+    "National Health Portal (India) / MoHFW - Common Symptoms, Emergency Helplines (112), and Rational Medicine Education",
+    "MedlinePlus (U.S. National Library of Medicine) - Drug & Symptom Patient Information"
+  ],
+  "disclaimer": {
+    "en": "Medi shares general health education only — never a diagnosis, prescription, or dosage advice.",
+    "kn": "ಮೆಡಿ ಕೇವಲ ಸಾಮಾನ್ಯ ಆರೋಗ್ಯ ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ — ಇದು ರೋಗನಿರ್ಣಯ, ಔಷಧಿ ಚೀಟಿ ಅಥವಾ ಪ್ರಮಾಣದ ಸಲಹೆಯಲ್ಲ.",
+    "hi": "मेडी केवल सामान्य स्वास्थ्य जानकारी साझा करता है — यह निदान, दवा का नुस्खा या खुराक की सलाह नहीं है।"
+  },
+  "greeting": {
+    "en": "Hey! 😊 How are you feeling today? Tell me what's bothering you. I'm here to help.",
+    "kn": "ನಮಸ್ಕಾರ! 😊 ಇಂದು ನಿಮಗೆ ಹೇಗೆ ಅನಿಸುತ್ತಿದೆ? ನಿಮಗೆ ಏನು ತೊಂದರೆಯಾಗುತ್ತಿದೆ ಎಂದು ತಿಳಿಸಿ — ನಾನು ಸಹಾಯ ಮಾಡಲು ಇಲ್ಲಿದ್ದೇನೆ.",
+    "hi": "नमस्ते! 😊 आज आप कैसा महसूस कर रहे हैं? बताइए आपको क्या परेशानी है, मैं मदद करने के लिए यहाँ हूँ।"
+  },
+  "emergency": {
+    "title": {
+      "en": "Please seek urgent medical help right away",
+      "kn": "ದಯವಿಟ್ಟು ತಕ್ಷಣ ತುರ್ತು ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ",
+      "hi": "कृपया तुरंत आपातकालीन चिकित्सा सहायता लें"
+    },
+    "message": {
+      "en": "What you described can be a medical emergency. Please do not wait for home care. Call 112 right away (in India) or go to the nearest emergency hospital with someone nearby if possible.",
+      "kn": "ನೀವು ತಿಳಿಸಿದ ಲಕ್ಷಣಗಳು ವೈದ್ಯಕೀಯ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಾಗಿರಬಹುದು. ಮನೆಮದ್ದಿಗಾಗಿ ಕಾಯಬೇಡಿ. ದಯವಿಟ್ಟು ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಯ ತುರ್ತು ವಿಭಾಗಕ್ಕೆ ಹೋಗಿ.",
+      "hi": "आपके बताए लक्षण चिकित्सीय आपातकाल हो सकते हैं। कृपया घरेलू देखभाल का इंतजार न करें। भारत में तुरंत 112 पर कॉल करें या नजदीकी अस्पताल के इमरजेंसी विभाग में जाएं।"
+    }
+  },
+  "prescribe_refusal": {
+    "en": "I want to keep you safe, so I cannot prescribe medicines, antibiotics, or tell you how many mg or tablets to take. Safe dosing depends on your age, weight, allergies, and medical history. Please check with a doctor or pharmacist.",
+    "kn": "ನಿಮ್ಮ ಸುರಕ್ಷತೆಗಾಗಿ ನಾನು ಔಷಧಿಗಳನ್ನು ಸೂಚಿಸಲು, ಆಂಟಿಬಯೋಟಿಕ್ ನೀಡಲು ಅಥವಾ ಎಷ್ಟು mg/ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಬೇಕೆಂದು ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ವೈದ್ಯರು ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಅವರನ್ನು ಕೇಳಿ.",
+    "hi": "आपकी सुरक्षा के लिए मैं कोई दवा, एंटीबायोटिक या कितने mg/गोली लेनी है यह नहीं बता सकता। सुरक्षित खुराक आपकी उम्र, एलर्जी और स्थिति पर निर्भर करती है — कृपया डॉक्टर या फार्मासिस्ट से पूछें।"
+  },
+  "symptoms": {
+    "fever": {
+      "keywords": ["fever", "temperature", "chills", "pyrexia", "ಜ್ವರ", "ಬಿಸಿ", "ನಡುಕ", "बुखार", "तेज बुखार", "कंपकंपी"],
+      "en": {
+        "title": "Fever",
+        "friendly_intro": "Running a fever can make you feel wiped out, so take it easy. Mild fever is often your body's natural response to a viral cold, seasonal infection, or heat.",
+        "possible_causes": "Often a temporary immune response to mild viral colds, seasonal infections, heat exhaustion, or recent vaccination.",
+        "self_care": "Simple self-care: rest comfortably, sip water or ORS often, wear light breathable clothes, and recheck your temperature every few hours.",
+        "common_medicines_note": "For comfort, pharmacists commonly discuss non-prescription fever reducers like Paracetamol. Always check for allergies, liver issues, pregnancy, or other medicines first with a pharmacist or doctor.",
+        "consult_doctor": "Check in with a doctor if it lasts over 48–72 hours, keeps climbing, or happens in a baby, elderly adult, or during pregnancy.",
+        "urgent_warnings": "Call 112 right away if there is confusion, stiff neck, breathing trouble, fainting, or seizures.",
+        "follow_up_question": "How long have you had the fever, and have you checked your temperature?",
+        "non_diagnosis_note": "Medi cannot determine the exact cause of your fever."
+      },
+      "kn": {
+        "title": "ಜ್ವರ",
+        "friendly_intro": "ಜ್ವರ ಬಂದಾಗ ದೇಹ ಬಹಳ ದಣಿದಂತೆ ಅನಿಸುತ್ತದೆ — ದಯವಿಟ್ಟು ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ. ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಸಣ್ಣ ವೈರಲ್ ಸೋಂಕು ಅಥವಾ ಹವಾಮಾನದ ಬದಲಾವಣೆಗೆ ದೇಹದ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿರುತ್ತದೆ.",
+        "possible_causes": "ಸಾಮಾನ್ಯ ವೈರಲ್ ಸೋಂಕುಗಳು, ಋತುಮಾನದ ಶೀತ, ದೇಹದ ಶಾಖ ಅಥವಾ ಇತ್ತೀಚಿನ ಲಸಿಕೆಗೆ ದೇಹದ ತಾತ್ಕಾಲಿಕ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿರಬಹುದು.",
+        "self_care": "ಸಾಕಷ್ಟು ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ, ನೀರು/ಒಆರ್‌ಎಸ್ ಆಗಾಗ ಕುಡಿಯಿರಿ ಮತ್ತು ಹಗುರವಾದ ಬಟ್ಟೆ ಧರಿಸಿ.",
+        "common_medicines_note": "ಸೌಮ್ಯ ಜ್ವರದ ಆರಾಮಕ್ಕಾಗಿ ಫಾರ್ಮಸಿಸ್ಟ್‌ಗಳು ಪ್ಯಾರಸಿಟಮಾಲ್ ಬಗ್ಗೆ ಸಾಮಾನ್ಯ ಮಾಹಿತಿ ನೀಡುತ್ತಾರೆ. ಅಲರ್ಜಿ, ಯಕೃತ್ತಿನ ಸಮಸ್ಯೆ ಅಥವಾ ಗರ್ಭಾವಸ್ಥೆಯಿದ್ದರೆ ಮೊದಲು ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+        "consult_doctor": "48–72 ಗಂಟೆಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಜ್ವರ ಇದ್ದರೆ ಅಥವಾ ವಾಂತಿ/ದದ್ದು ಕಂಡರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ಗೊಂದಲ, ಕುತ್ತಿಗೆ ಬಿಗಿತ, ಉಸಿರಾಟದ ತೊಂದರೆ ಅಥವಾ ಸೆಳೆತ ಇದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ನಿಮಗೆ ಜ್ವರ ಎಷ್ಟು ದಿನಗಳಿಂದ ಇದೆ, ಮತ್ತು ಬೇರೆ ಯಾವ ಲಕ್ಷಣಗಳು ಕಾಣಿಸುತ್ತಿವೆ?",
+        "non_diagnosis_note": "ನಿಮ್ಮ ಜ್ವರಕ್ಕೆ ನಿಖರವಾದ ಕಾರಣವನ್ನು MedGuard AI ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+      },
+      "hi": {
+        "title": "बुखार",
+        "friendly_intro": "बुखार में शरीर काफी थका हुआ महसूस कर सकता है, इसलिए थोड़ा आराम करें। हल्का बुखार अक्सर सामान्य वायरल या मौसमी बदलाव पर शरीर की प्रतिक्रिया होता है।",
+        "possible_causes": "सामान्य वायरल संक्रमण, मौसमी सर्दी, गर्मी या हाल के टीकाकरण के प्रति अस्थायी प्रतिरक्षा प्रतिक्रिया।",
+        "self_care": "आराम करें, थोड़ी-थोड़ी देर में पानी या ORS पिएं, हल्के कपड़े पहनें और तापमान देखते रहें।",
+        "common_medicines_note": "आराम के लिए आमतौर पर पैरासिटामोल जैसी सामान्य बुखार की दवा की जानकारी दी जाती है। किसी भी एलर्जी, लिवर समस्या या गर्भावस्था में पहले डॉक्टर या फार्मासिस्ट से पूछें।",
+        "consult_doctor": "बुखार 48–72 घंटे से ज्यादा रहे, छोटे बच्चे/बुजुर्ग को हो या उल्टी/दाने हों तो डॉक्टर को दिखाएं।",
+        "urgent_warnings": "भ्रम, गर्दन में अकड़न, सांस की तकलीफ या दौरे पड़ें तो तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "आपको यह बुखार कितने समय से है, और क्या शरीर दर्द या खांसी भी है?",
+        "non_diagnosis_note": "MedGuard AI आपके बुखार का सटीक कारण निर्धारित नहीं कर सकता।"
+      }
+    },
+    "common_cold": {
+      "keywords": ["cold", "runny nose", "sneezing", "blocked nose", "stuffy nose", "nasal congestion", "ಶೀತ", "ಮೂಗು ಸೋರುವಿಕೆ", "ಸೀನು", "जुकाम", "सर्दी", "बहती नाक", "छींक"],
+      "en": {
+        "title": "Common Cold & Stuffy Nose",
+        "friendly_intro": "A stuffy or runny nose is super uncomfortable, especially when trying to sleep. Most mild colds settle down on their own within a few days.",
+        "possible_causes": "Usually caused by mild upper-airway viruses, dust, or seasonal allergy triggers.",
+        "self_care": "General self-care: drink warm liquids, rest well, try gentle steam inhalation or a saline nasal spray, and wash hands often.",
+        "common_medicines_note": "For mild sneezing/runny nose, pharmacists often explain antihistamines like Cetirizine or simple saline sprays. Please confirm allergies, drowsiness precautions, or interactions with other drugs first.",
+        "consult_doctor": "See a doctor if symptoms linger past 7–10 days or come with high fever or facial/ear pain.",
+        "urgent_warnings": "Call 112 right away if breathing feels labored or your chest feels tight.",
+        "follow_up_question": "Did it start suddenly today, and do you also have fever or a sore throat?",
+        "non_diagnosis_note": "Medi cannot determine whether symptoms are a viral cold or allergies without a clinical exam."
+      },
+      "kn": {
+        "title": "ಸಾಮಾನ್ಯ ಶೀತ ಮತ್ತು ಮೂಗು ಕಟ್ಟುವಿಕೆ",
+        "friendly_intro": "ಮೂಗು ಕಟ್ಟಿದಾಗ ಅಥವಾ ಸೋರುವಾಗ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದು ಕಷ್ಟವಾಗುತ್ತದೆ. ಸಾಮಾನ್ಯ ಶೀತವು ಹೆಚ್ಚಾಗಿ ಕೆಲವು ದಿನಗಳಲ್ಲಿ ತಾನಾಗಿಯೇ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+        "possible_causes": "ಸಣ್ಣ ವೈರಸ್‌ಗಳು, ಧೂಳು ಅಥವಾ ಹವಾಮಾನದ ಬದಲಾವಣೆಯಿಂದ ಉಂಟಾಗುತ್ತದೆ.",
+        "self_care": "ಬೆಚ್ಚಗಿನ ನೀರು ಕುಡಿಯಿರಿ, ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ ಮತ್ತು ಹಗುರ ಹಬೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "common_medicines_note": "ಸೀನು ಅಥವಾ ಮೂಗು ಸೋರುವಿಕೆಗೆ ಸೆಟಿರಿಜಿನ್ ಅಥವಾ ಸೆಲೈನ್ ಸ್ಪ್ರೇ ಬಗ್ಗೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಸಲಹೆ ನೀಡಬಹುದು; ಅಲರ್ಜಿ ಅಥವಾ ಇತರ ಔಷಧಿಗಳಿದ್ದರೆ ಮೊದಲು ತಿಳಿಸಿ.",
+        "consult_doctor": "7–10 ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಇದ್ದರೆ ಅಥವಾ ಜ್ವರ/ಕಿವಿ ನೋವು ಬಂದರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ಉಸಿರಾಡಲು ಕಷ್ಟವಾದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಶೀತ ಎಷ್ಟು ದಿನಗಳಿಂದ ಇದೆ, ಮತ್ತು ಗಂಟಲು ನೋವು ಅಥವಾ ಜ್ವರ ಇದೆಯೇ?",
+        "non_diagnosis_note": "ಶೀತ ಮತ್ತು ಅಲರ್ಜಿಯನ್ನು ವೈದ್ಯರ ಪರೀಕ್ಷೆಯಿಲ್ಲದೆ ಬೇರ್ಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+      },
+      "hi": {
+        "title": "सामान्य सर्दी-जुकाम",
+        "friendly_intro": "नाक बंद होना या बहना काफी परेशान करता है। अधिकतर सामान्य जुकाम आराम और देखभाल से कुछ दिनों में ठीक हो जाते हैं।",
+        "possible_causes": "हल्के श्वसन वायरस, धूल या मौसमी एलर्जी इसके आम कारण हैं।",
+        "self_care": "गुनगुना पानी या सूप लें, आराम करें और हल्की भाप या सेलाइन स्प्रे आज़माएं।",
+        "common_medicines_note": "छींक या बहती नाक में आराम के लिए आमतौर पर सेटिरिज़िन या सेलाइन स्प्रे की जानकारी दी जाती है। एलर्जी, नींद आने की सावधानी या अन्य दवाओं के लिए फार्मासिस्ट से पूछें।",
+        "consult_doctor": "यदि 7–10 दिन से ज्यादा रहे या तेज बुखार/कान दर्द हो तो डॉक्टर को दिखाएं।",
+        "urgent_warnings": "सांस लेने में तकलीफ या सीने में जकड़न हो तो तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "जुकाम कब से शुरू हुआ, और क्या बुखार या गले में खराश भी है?",
+        "non_diagnosis_note": "वायरल सर्दी और एलर्जी में फर्क केवल डॉक्टर ही कर सकते हैं।"
+      }
+    },
+    "cough": {
+      "keywords": ["cough", "coughing", "sore throat", "phlegm", "throat irritation", "ಕೆಮ್ಮು", "ಗಂಟಲು ಕೆರೆತ", "खांसी", "गले में खराश", "बलगम"],
+      "en": {
+        "title": "Cough & Sore Throat",
+        "friendly_intro": "An irritated throat or cough can be exhausting, especially at night. Let's focus on soothing your throat while watching for red flags.",
+        "possible_causes": "Often linked to cold post-nasal drip, dry air, smoke/dust, or recovering airways.",
+        "self_care": "Wellness tips: sip warm water, try a gentle warm salt-water gargle, avoid smoke or dust, and prop your head up slightly when resting.",
+        "common_medicines_note": "For dry/irritated throats, pharmacists often suggest soothing lozenges or basic cough syrups tailored to dry vs. wet cough. Always share allergies, asthma, or pregnancy with your pharmacist first.",
+        "consult_doctor": "Consult a doctor if your cough lasts more than 2–3 weeks, keeps you awake, or brings thick mucus with high fever.",
+        "urgent_warnings": "Call 112 right away if you cough up blood, wheeze severely, or struggle to breathe.",
+        "follow_up_question": "Is your cough mostly dry or bringing up mucus, and how many days has it lasted?",
+        "non_diagnosis_note": "Medi cannot listen to your chest or determine the exact respiratory cause."
+      },
+      "kn": {
+        "title": "ಕೆಮ್ಮು ಮತ್ತು ಗಂಟಲು ಕಿರಿಕಿರಿ",
+        "friendly_intro": "ಕೆಮ್ಮು ಮತ್ತು ಗಂಟಲು ಕೆರೆತ ರಾತ್ರಿ ನಿದ್ರೆಗೆ ತೊಂದರೆ ನೀಡಬಹುದು. ಗಂಟಲಿಗೆ ಹಗುರ ಆರಾಮ ನೀಡುವುದು ಈಗ ಉತ್ತಮ.",
+        "possible_causes": "ಶೀತ, ಒಣ ಗಾಳಿ, ಧೂಳು/ಹೊಗೆ ಅಥವಾ ಗಂಟಲಿನ ಕಿರಿಕಿರಿಯಿಂದ ಉಂಟಾಗಬಹುದು.",
+        "self_care": "ಬೆಚ್ಚಗಿನ ನೀರು ಕುಡಿಯಿರಿ, ಉಪ್ಪು ನೀರಿನಿಂದ ಗಂಟಲು ಮುಕ್ಕಳಿಸಿ ಮತ್ತು ಧೂಳಿನಿಂದ ದೂರವಿರಿ.",
+        "common_medicines_note": "ಒಣ ಅಥವಾ ಕಫದ ಕೆಮ್ಮಿಗೆ ಅನುಗುಣವಾಗಿ ಲೋಜೆಂಜ್‌ಗಳು ಅಥವಾ ಸಿರಪ್ ಬಗ್ಗೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಮಾಹಿತಿ ನೀಡಬಲ್ಲರು — ಅಲರ್ಜಿ ಅಥವಾ ಅಸ್ತಮಾ ಇದ್ದರೆ ಮೊದಲು ತಿಳಿಸಿ.",
+        "consult_doctor": "2–3 ವಾರಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕೆಮ್ಮು ಇದ್ದರೆ ಅಥವಾ ಜ್ವರ ಹೆಚ್ಚಾದರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ರಕ್ತ ಮಿಶ್ರಿತ ಕಫ ಅಥವಾ ಉಸಿರಾಟದ ತೊಂದರೆಯಿದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ನಿಮ್ಮದು ಒಣ ಕೆಮ್ಮೇ ಅಥವಾ ಕಫದ ಕೆಮ್ಮೇ, ಮತ್ತು ಎಷ್ಟು ದಿನಗಳಿಂದ ಇದೆ?",
+        "non_diagnosis_note": "ಕೆಮ್ಮಿನ ನಿಖರ ಕಾರಣವನ್ನು ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆಯಿಲ್ಲದೆ ತಿಳಿಯಲಾಗುವುದಿಲ್ಲ."
+      },
+      "hi": {
+        "title": "खांसी और गले की खराश",
+        "friendly_intro": "खांसी और गले में खराश रात में आराम करना मुश्किल कर सकती है। गले को शांत रखना मददगार हो सकता है।",
+        "possible_causes": "सर्दी, शुष्क हवा, धूल/धुएं या गले में हल्की जलन से हो सकती है।",
+        "self_care": "गुनगुना पानी पिएं, हल्के गुनगुने नमक पानी से गरारे करें और धुएं/धूल से बचें।",
+        "common_medicines_note": "सूखी या बलगम वाली खांसी के अनुसार लोजेंजेस या सामान्य सिरप के बारे में फार्मासिस्ट जानकारी देते हैं; अस्थमा, एलर्जी या गर्भावस्था की जानकारी पहले जरूर दें।",
+        "consult_doctor": "खांसी 2–3 हफ्ते से ज्यादा रहे या तेज बुखार हो तो डॉक्टर से मिलें।",
+        "urgent_warnings": "खांसी में खून आए या सांस फूलने लगे तो तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "क्या खांसी सूखी है या बलगम वाली, और यह कितने दिनों से है?",
+        "non_diagnosis_note": "खांसी के सही कारण के लिए डॉक्टर द्वारा जांच जरूरी है।"
+      }
+    },
+    "headache": {
+      "keywords": ["headache", "head pain", "migraine", "ತಲೆನೋವು", "ತಲೆ ಸಿಡಿತ", "सिरदर्द", "सिर में दर्द"],
+      "en": {
+        "title": "Headache",
+        "friendly_intro": "Headaches can really drain your focus! Everyday triggers like skipped meals, dehydration, or screen strain are very common.",
+        "possible_causes": "Commonly triggered by dehydration, missed meals, screen eye strain, lack of sleep, tension, or sinus pressure.",
+        "self_care": "General self-care: rest in a quiet, dim room, drink a glass of water, step away from bright screens, and eat on time.",
+        "common_medicines_note": "Over-the-counter options commonly used for mild headaches include Paracetamol or NSAIDs like Ibuprofen. Check with a pharmacist or doctor if you have stomach ulcers, kidney/liver issues, allergies, pregnancy, or take daily medicines.",
+        "consult_doctor": "Consult a doctor if headaches happen often, keep getting worse over days, or don't ease with rest.",
+        "urgent_warnings": "Call 112 right away for a sudden thunderclap headache, head injury, fever with stiff neck, vision changes, or weakness.",
+        "follow_up_question": "How long have you had this headache, and are you feeling tired or sensitive to light?",
+        "non_diagnosis_note": "Medi cannot determine whether it is a tension headache, migraine, or blood pressure issue."
+      },
+      "kn": {
+        "title": "ತಲೆನೋವು",
+        "friendly_intro": "ತಲೆನೋವು ನಿಮ್ಮ ದಿನದ ಕೆಲಸಕ್ಕೆ ಅಡ್ಡಿಪಡಿಸಬಹುದು. ನೀರಿನ ಕೊರತೆ, ನಿದ್ರೆಯ ಕೊರತೆ ಅಥವಾ ಮೊಬೈಲ್/ಕಂಪ್ಯೂಟರ್ ಪರದೆಯ ಒತ್ತಡ ಸಾಮಾನ್ಯ ಕಾರಣಗಳಾಗಿವೆ.",
+        "possible_causes": "ನೀರಿನ ಕೊರತೆ, ಸಮಯಕ್ಕೆ ಊಟ ಮಾಡದಿರುವುದು, ಪರದೆಯ ಒತ್ತಡ, ನಿದ್ರಾಹೀನತೆ ಅಥವಾ ಸೈನಸ್.",
+        "self_care": "ಶಾಂತ ಮತ್ತು ಕಡಿಮೆ ಬೆಳಕಿನ ಕೋಣೆಯಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ, ನೀರು ಕುಡಿಯಿರಿ ಮತ್ತು ಪರದೆಯಿಂದ ವಿರಾಮ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "common_medicines_note": "ಸಾಮಾನ್ಯ ತಲೆನೋವಿಗೆ ಪ್ಯಾರಸಿಟಮಾಲ್ ಅಥವಾ ಇಬುಪ್ರೊಫೇನ್ ಬಗ್ಗೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಮಾಹಿತಿ ನೀಡುತ್ತಾರೆ. ಹೊಟ್ಟೆಯ ಹುಣ್ಣು, ಅಲರ್ಜಿ ಅಥವಾ ಗರ್ಭಾವಸ್ಥೆ ಇದ್ದರೆ ಮೊದಲು ತಿಳಿಸಿ.",
+        "consult_doctor": "ಪದೇ ಪದೇ ತಲೆನೋವು ಬರುತ್ತಿದ್ದರೆ ಅಥವಾ ವಿಶ್ರಾಂತಿಯಿಂದ ಕಡಿಮೆಯಾಗದಿದ್ದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "urgent_warnings": "ಹಠಾತ್ ತೀವ್ರ ನೋವು, ತಲೆಗೆ ಪೆಟ್ಟು, ಕುತ್ತಿಗೆ ಬಿಗಿತ ಅಥವಾ ದೃಷ್ಟಿ ಬದಲಾವಣೆ ಇದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಈ ತಲೆನೋವು ಎಷ್ಟು ಹೊತ್ತಿನಿಂದ ಇದೆ, ಮತ್ತು ನೀರು ಅಥವಾ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",
+        "non_diagnosis_note": "ತಲೆನೋವಿನ ನಿಖರ ಪ್ರಕಾರವನ್ನು MedGuard AI ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+      },
+      "hi": {
+        "title": "सिरदर्द",
+        "friendly_intro": "सिरदर्द काम पर ध्यान लगाना मुश्किल कर देता है। अक्सर कम पानी, भूख या स्क्रीन थकान इसकी सामान्य वजह होती है।",
+        "possible_causes": "पानी की कमी, समय पर न खाना, स्क्रीन से आंखों पर तनाव, कम नींद या साइनस।",
+        "self_care": "शांत और कम रोशनी वाले कमरे में आराम करें, एक गिलास पानी पिएं और स्क्रीन से थोड़ी दूरी रखें।",
+        "common_medicines_note": "हल्के सिरदर्द में आमतौर पर पैरासिटामोल या इबुप्रोफेन जैसी दवाओं की शैक्षिक जानकारी मिलती है। पेट के अल्सर, किडनी/लिवर समस्या, एलर्जी या गर्भावस्था में पहले डॉक्टर/फार्मासिस्ट से सलाह लें।",
+        "consult_doctor": "सिरदर्द बार-बार हो या आराम से ठीक न हो तो डॉक्टर को दिखाएं।",
+        "urgent_warnings": "अचानक बहुत तेज सिरदर्द, सिर में चोट, गर्दन अकड़न, धुंधला दिखना या कमजोरी हो तो तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "सिरदर्द कितने समय से है, और क्या आपको रोशनी से परेशानी या थकान भी लग रही है?",
+        "non_diagnosis_note": "सिरदर्द का सटीक कारण केवल डॉक्टर ही जांच सकते हैं।"
+      }
+    },
+    "body_pain": {
+      "keywords": ["body pain", "muscle ache", "body ache", "myalgia", "joint ache", "backache", "ಮೈಕೈ ನೋವು", "ಸ್ನಾಯು ನೋವು", "ಮೈ ನೋವು", "शरीर में दर्द", "बदन दर्द", "मांसपेशियों में दर्द"],
+      "en": {
+        "title": "Body Pain & Muscle Aches",
+        "friendly_intro": "Aching muscles or body stiffness really slows you down. Rest and gentle warmth often help everyday soreness settle.",
+        "possible_causes": "Often comes from heavy activity, long sitting hours, poor sleep, mild dehydration, or early viral tiredness.",
+        "self_care": "General self-care: rest sore areas, stay hydrated, try gentle warmth or light stretching if comfortable.",
+        "common_medicines_note": "Pharmacists commonly discuss Paracetamol or anti-inflammatory pain relievers like Ibuprofen (or topical gels) for mild aches — always verify kidney/stomach safety, allergies, and interactions first.",
+        "consult_doctor": "See a doctor if soreness lasts over several days, joints look swollen/red, or fever joins in.",
+        "urgent_warnings": "Call 112 right away if pain comes with chest pressure, sudden weakness/numbness, or trouble breathing.",
+        "follow_up_question": "Did the ache start after physical strain or travel, or do you also feel feverish?",
+        "non_diagnosis_note": "Medi cannot evaluate joint or muscle injuries directly."
+      },
+      "kn": {
+        "title": "ಮೈಕೈ ನೋವು",
+        "friendly_intro": "ಮೈಕೈ ನೋವಿನಿಂದ ದೇಹ ಭಾರವಾದಂತೆ ಅನಿಸಬಹುದು. ಹಗುರ ವಿಶ್ರಾಂತಿ ಮತ್ತು ಬಿಸಿ ಶಾಖ ಆರಾಮ ನೀಡುತ್ತದೆ.",
+        "possible_causes": "ಹೆಚ್ಚಿನ ದೈಹಿಕ ಶ್ರಮ, ಒಂದೇ ಭಂಗಿಯಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳುವುದು, ನಿದ್ರೆಯ ಕೊರತೆ ಅಥವಾ ವೈರಲ್ ಆಯಾಸ.",
+        "self_care": "ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ, ನೀರು ಕುಡಿಯಿರಿ ಮತ್ತು ನೋವಿರುವ ಜಾಗಕ್ಕೆ ಹಗುರ ಬಿಸಿ ಶಾಖ ನೀಡಿ.",
+        "common_medicines_note": "ಸೌಮ್ಯ ನೋವಿಗೆ ಪ್ಯಾರಸಿಟಮಾಲ್ ಅಥವಾ ಇಬುಪ್ರೊಫೇನ್ ಬಗ್ಗೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಮಾಹಿತಿ ನೀಡಬಲ್ಲರು — ಹೊಟ್ಟೆ ಅಥವಾ ಮೂತ್ರಪಿಂಡದ ಸಮಸ್ಯೆಯಿದ್ದರೆ ಮೊದಲು ತಿಳಿಸಿ.",
+        "consult_doctor": "ಹಲವು ದಿನಗಳವರೆಗೆ ನೋವು ಇದ್ದರೆ ಅಥವಾ ಕೀಲುಗಳ ಊತ/ಜ್ವರ ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ಎದೆ ಒತ್ತಡ, ಕೈಕಾಲು ದೌರ್ಬಲ್ಯ ಅಥವಾ ಉಸಿರಾಟದ ತೊಂದರೆ ಇದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಈ ನೋವು ಶ್ರಮದ ನಂತರ ಶುರುವಾಯಿತೇ, ಅಥವಾ ಜ್ವರವೂ ಇದೆಯೇ?",
+        "non_diagnosis_note": "ನಿರಂತರ ನೋವಿಗೆ ವೈದ್ಯರ ಪರೀಕ್ಷೆ ಅಗತ್ಯ."
+      },
+      "hi": {
+        "title": "बदन दर्द और मांसपेशियों में दर्द",
+        "friendly_intro": "पूरे बदन में दर्द या जकड़न काफी थका देने वाली होती है। आराम और हल्की सिंकाई से अक्सर राहत मिलती है।",
+        "possible_causes": "शारीरिक थकान, लंबे समय तक एक ही मुद्रा में बैठना, कम नींद या हल्का वायरल बुखार।",
+        "self_care": "आराम करें, पर्याप्त पानी पिएं और आरामदायक हल्की सिंकाई करें।",
+        "common_medicines_note": "हल्के दर्द में फार्मासिस्ट आमतौर पर पैरासिटामोल या इबुप्रोफेन जैसी दवाओं की सामान्य जानकारी देते हैं। पेट/किडनी की समस्या, एलर्जी या अन्य दवाओं के लिए पहले पूछें।",
+        "consult_doctor": "दर्द कई दिन रहे, जोड़ों में सूजन हो या बुखार आए तो डॉक्टर को दिखाएं।",
+        "urgent_warnings": "सीने में दबाव, अचानक कमजोरी या सांस फूलने पर तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "क्या यह दर्द शारीरिक मेहनत के बाद शुरू हुआ है, या हल्का बुखार भी लग रहा है?",
+        "non_diagnosis_note": "लगातार रहने वाले दर्द की जांच डॉक्टर ही कर सकते हैं।"
+      }
+    },
+    "stomach_discomfort": {
+      "keywords": ["stomach", "acidity", "indigestion", "nausea", "bloating", "abdominal discomfort", "gas", "loose motion", "diarrhea", "ಹೊಟ್ಟೆ ನೋವು", "ಗ್ಯಾಸ್", "ಅಜೀರ್ಣ", "ಹೊಟ್ಟೆ", "पेट दर्द", "गैस", "एसिडिटी", "अपच", "पेट खराब"],
+      "en": {
+        "title": "Mild Stomach Upset / Acidity",
+        "friendly_intro": "An upset stomach or acidity can ruin your appetite and comfort. Keeping meals light and staying hydrated usually helps mild episodes calm down.",
+        "possible_causes": "Commonly linked to spicy/oily meals, skipped or rushed eating, mild acidity, or a mild stomach bug.",
+        "self_care": "General self-care: eat small bland meals, sip clean water or ORS slowly, skip spicy/greasy food for a day, and sit upright for 30 minutes after eating.",
+        "common_medicines_note": "Pharmacists commonly discuss Antacids for sour heartburn or ORS for loose motions. Avoid painkillers like NSAIDs if your stomach hurts, and verify kidney/allergy safety first.",
+        "consult_doctor": "See a doctor if discomfort lasts over 2–3 days, keeps returning, or comes with fever or persistent diarrhea.",
+        "urgent_warnings": "Call 112 right away for severe sharp belly pain, vomiting blood, black stools, or inability to keep fluids down.",
+        "follow_up_question": "Are you feeling mostly acidity/bloating or cramping with loose motions, and when did it begin?",
+        "non_diagnosis_note": "Medi cannot determine the exact cause of abdominal symptoms."
+      },
+      "kn": {
+        "title": "ಸಾಮಾನ್ಯ ಹೊಟ್ಟೆ ಅಸ್ವಸ್ಥತೆ / ಆಮ್ಲೀಯತೆ",
+        "friendly_intro": "ಹೊಟ್ಟೆ ಉರಿ ಅಥವಾ ಅಜೀರ್ಣ ಬಹಳ ಕಿರಿಕಿರಿ ಉಂಟುಮಾಡುತ್ತದೆ. ಲಘು ಆಹಾರ ಮತ್ತು ನೀರು ಹೊಟ್ಟೆಗೆ ಬೇಗ ಆರಾಮ ನೀಡಬಹುದು.",
+        "possible_causes": "ಮಸಾಲೆ/ಎಣ್ಣೆ ಆಹಾರ, ಅಸಮಯದ ಊಟ, ಆಮ್ಲೀಯತೆ ಅಥವಾ ಗ್ಯಾಸ್.",
+        "self_care": "ಲಘು ಸೌಮ್ಯ ಆಹಾರ ಸೇವಿಸಿ, ಶುದ್ಧ ನೀರು ಅಥವಾ ಒಆರ್‌ಎಸ್ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ಕುಡಿಯಿರಿ ಮತ್ತು ತಿಂದ ತಕ್ಷಣ ಮಲಗಬೇಡಿ.",
+        "common_medicines_note": "ಆಮ್ಲೀಯತೆಗೆ ಆಂಟಾಸಿಡ್ ಅಥವಾ ಭೇದಿಗೆ ಒಆರ್‌ಎಸ್ ಬಗ್ಗೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಸಲಹೆ ನೀಡುತ್ತಾರೆ; ಅಲರ್ಜಿ ಅಥವಾ ಮೂತ್ರಪಿಂಡದ ಸಮಸ್ಯೆಯಿದ್ದರೆ ಮೊದಲು ತಿಳಿಸಿ.",
+        "consult_doctor": "2–3 ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಇದ್ದರೆ ಅಥವಾ ಜ್ವರ/ಭೇದಿ ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ತೀವ್ರ ಹೊಟ್ಟೆ ನೋವು, ರಕ್ತವಾಂತಿ ಅಥವಾ ದ್ರವವನ್ನೂ ಕುಡಿಯಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಹೊಟ್ಟೆ ಉರಿ ಅಥವಾ ಗ್ಯಾಸ್ ಹೆಚ್ಚಾಗಿದೆಯೇ, ಅಥವಾ ಭೇದಿಯ ಲಕ್ಷಣ ಇದೆಯೇ?",
+        "non_diagnosis_note": "ಹೊಟ್ಟೆ ನೋವಿನ ನಿಖರ ಕಾರಣವನ್ನು ವೈದ್ಯರ ಪರೀಕ್ಷೆಯಿಲ್ಲದೆ ನಿರ್ಧರಿಸಲಾಗುವುದಿಲ್ಲ."
+      },
+      "hi": {
+        "title": "पेट की हल्की परेशानी / एसिडिटी",
+        "friendly_intro": "पेट खराब या एसिडिटी होने पर कुछ भी खाना मुश्किल लगता है। हल्का भोजन और धीरे-धीरे पानी पीना आराम दे सकता है।",
+        "possible_causes": "मसालेदार या तला भोजन, अनियमित खाना, हल्की एसिडिटी या गैस।",
+        "self_care": "हल्का सादा भोजन थोड़ी मात्रा में लें, साफ पानी या ORS धीरे-धीरे पिएं और खाने के तुरंत बाद न लेटें।",
+        "common_medicines_note": "खट्टी डकार/जलन के लिए आमतौर पर एंटासिड और पतले दस्त में ORS की जानकारी दी जाती है। किडनी समस्या, एलर्जी या अन्य दवाओं के बारे में फार्मासिस्ट से पूछें।",
+        "consult_doctor": "यदि 2–3 दिनों से अधिक रहे या बुखार/लगातार दस्त हों तो डॉक्टर को दिखाएं।",
+        "urgent_warnings": "तेज पेट दर्द, खून की उल्टी, काला मल या पानी न पचने पर तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "क्या आपको मुख्य रूप से एसिडिटी/गैस महसूस हो रही है या दस्त भी हैं?",
+        "non_diagnosis_note": "पेट से जुड़े लक्षणों का निदान बिना चिकित्सकीय जांच के नहीं हो सकता।"
+      }
+    },
+    "fatigue": {
+      "keywords": ["fatigue", "tired", "tiredness", "weakness", "exhaustion", "low energy", "ಆಯಾಸ", "ದಣಿವು", "ಸುಸ್ತು", "थकान", "कमजोरी", "सुस्ती"],
+      "en": {
+        "title": "General Fatigue & Low Energy",
+        "friendly_intro": "Feeling drained all the time is tough on your day. Let's look at gentle recovery habits alongside your verified lab history if you have any.",
+        "possible_causes": "Often reflects short sleep, stress, mild dehydration, recovering from illness, or low hemoglobin, thyroid, sugar, or vitamin D.",
+        "self_care": "General self-care: aim for 7–8 hours of steady sleep, hydrate regularly, eat balanced iron/protein-rich meals, and take short stretch breaks.",
+        "common_medicines_note": "Skip random energy pills or supplements without lab proof — a doctor can check confirmed blood tests (like Hemoglobin, Vitamin D, or TSH) before suggesting anything.",
+        "consult_doctor": "Consult a doctor if tiredness lasts weeks despite good rest so routine labs can be checked safely.",
+        "urgent_warnings": "Call 112 right away if weakness comes on suddenly with chest pain, breathlessness, fainting, or one-sided numbness.",
+        "follow_up_question": "Has this tiredness been building over weeks, or did it start suddenly in the last couple of days?",
+        "non_diagnosis_note": "Medi cannot determine why tiredness persists without a medical evaluation."
+      },
+      "kn": {
+        "title": "ಸಾಮಾನ್ಯ ಆಯಾಸ ಮತ್ತು ಶಕ್ತಿ ಕೊರತೆ",
+        "friendly_intro": "ನಿರಂತರ ಸುಸ್ತು ನಿಮ್ಮ ದೈನಂದಿನ ಚಟುವಟಿಕೆಯನ್ನು ನಿಧಾನಗೊಳಿಸಬಹುದು. ಸರಿಯಾದ ನಿದ್ರೆ ಮತ್ತು ಪೌಷ್ಟಿಕ ಆಹಾರ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "possible_causes": "ನಿದ್ರೆಯ ಕೊರತೆ, ಒತ್ತಡ, ನೀರಿನ ಕೊರತೆ, ಅಥವಾ ಹಿಮೋಗ್ಲೋಬಿನ್/ಥೈರಾಯ್ಡ್/ವಿಟಮಿನ್ ವ್ಯತ್ಯಾಸಗಳು.",
+        "self_care": "7–8 ಗಂಟೆ ನಿಯಮಿತ ನಿದ್ರೆ ಮಾಡಿ, ಸಾಕಷ್ಟು ನೀರು ಕುಡಿಯಿರಿ ಮತ್ತು ಸಮತೋಲಿತ ಆಹಾರ ಸೇವಿಸಿ.",
+        "common_medicines_note": "ವೈದ್ಯರ ಪರೀಕ್ಷೆಯಿಲ್ಲದೆ ಸ್ವಯಂ ಸಪ್ಲಿಮೆಂಟ್ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ — ದೃಢೀಕೃತ ರಕ್ತ ಪರೀಕ್ಷೆ ಆಧರಿಸಿ ವೈದ್ಯರು ಸಲಹೆ ನೀಡುತ್ತಾರೆ.",
+        "consult_doctor": "ವಿಶ್ರಾಂತಿಯ ನಂತರವೂ ಹಲವು ವಾರ ಆಯಾಸ ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "urgent_warnings": "ಎದೆ ನೋವು, ಉಸಿರಾಟದ ತೊಂದರೆ ಅಥವಾ ತಲೆಸುತ್ತು ಇದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಈ ಸುಸ್ತು ಹಲವು ವಾರಗಳಿಂದ ಇದೆಯೇ ಅಥವಾ ಇತ್ತೀಚೆಗೆ ಶುರುವಾಯಿತೇ?",
+        "non_diagnosis_note": "ನಿರಂತರ ಆಯಾಸಕ್ಕೆ ವೈದ್ಯರ ಪರೀಕ್ಷೆ ಅಗತ್ಯ."
+      },
+      "hi": {
+        "title": "सामान्य थकान और ऊर्जा की कमी",
+        "friendly_intro": "लगातार कमजोरी या थकान महसूस होना दिन भर के काम को कठिन बना देता है। आराम और सही जांच दोनों मददगार हो सकते हैं।",
+        "possible_causes": "नींद की कमी, तनाव, पानी की कमी, या हीमोग्लोबिन, थायरॉइड, शुगर या विटामिन D में बदलाव।",
+        "self_care": "नियमित 7–8 घंटे की नींद लें, पानी पर्याप्त पिएं और संतुलित पौष्टिक आहार लें।",
+        "common_medicines_note": "बिना डॉक्टर की सलाह के सप्लीमेंट्स या टॉनिक शुरू न करें — पुष्टि किए गए लैब टेस्ट देखकर डॉक्टर सही मार्गदर्शन देते हैं।",
+        "consult_doctor": "आराम के बाद भी कई हफ्तों तक थकान रहे तो डॉक्टर से मिलें।",
+        "urgent_warnings": "सीने में दर्द, सांस फूलना, चक्कर या अचानक कमजोरी हो तो तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "क्या यह थकान कई हफ्तों से बनी हुई है, या पिछले कुछ दिनों में शुरू हुई है?",
+        "non_diagnosis_note": "थकान का सटीक कारण केवल डॉक्टर ही निर्धारित कर सकते हैं।"
+      }
+    },
+    "hydration_wellness": {
+      "keywords": ["hydration", "dehydration", "water intake", "wellness", "healthy lifestyle", "sleep", "diet", "ors", "ನೀರು", "ಆರೋಗ್ಯ", "ಜೀವನಶೈಲಿ", "हाइड्रेशन", "पानी", "स्वास्थ्य", "जीवनशैली"],
+      "en": {
+        "title": "Hydration & Daily Wellness",
+        "friendly_intro": "Great question! Small daily habits around water, balanced meals, and steady sleep go a long way.",
+        "possible_causes": "Steady hydration and rest support energy, focus, digestion, and circulation every day.",
+        "self_care": "Wellness self-care: sip clean water regularly, fill half your plate with vegetables/fruits, keep consistent sleep times, and move gently daily.",
+        "common_medicines_note": "For mild heat sweat or fluid loss, plain water or properly mixed ORS packets are commonly used; check with a doctor if you have kidney or heart fluid limits.",
+        "consult_doctor": "Ask a doctor or dietitian if you feel constantly thirsty, dizzy, or noticed sudden swelling.",
+        "urgent_warnings": "Call 112 right away for fainting, severe confusion, inability to drink fluids, or minimal urine.",
+        "follow_up_question": "Are you asking for everyday wellness tips or recovering from heat or fluid loss today?",
+        "non_diagnosis_note": "Medi offers general wellness education; tailor dietary changes with your doctor."
+      },
+      "kn": {
+        "title": "ನೀರಿನ ಸಮತೋಲನ ಮತ್ತು ದೈನಂದಿನ ಆರೋಗ್ಯ",
+        "friendly_intro": "ಉತ್ತಮ ಪ್ರಶ್ನೆ! ಪ್ರತಿನಿತ್ಯದ ಸಣ್ಣ ಆರೋಗ್ಯ ಅಭ್ಯಾಸಗಳು ದೊಡ್ಡ ಬದಲಾವಣೆ ತರುತ್ತವೆ.",
+        "possible_causes": "ಸಾಕಷ್ಟು ನೀರು, ನಿಯಮಿತ ನಿದ್ರೆ ಮತ್ತು ಪೌಷ್ಟಿಕ ಆಹಾರ ದೇಹದ ಶಕ್ತಿಯನ್ನು ಕಾಪಾಡುತ್ತವೆ.",
+        "self_care": "ದಿನವಿಡೀ ಶುದ್ಧ ನೀರು ಕುಡಿಯಿರಿ, ತಾಜಾ ಹಣ್ಣು-ತರಕಾರಿ ಸೇವಿಸಿ ಮತ್ತು ನಿಯಮಿತ ನಿದ್ರೆ ಪಾಲಿಸಿ.",
+        "common_medicines_note": "ಸೌಮ್ಯ ದ್ರವ ಕೊರತೆಗೆ ಶುದ್ಧ ನೀರು ಅಥವಾ ಒಆರ್‌ಎಸ್ ಬಳಸಲಾಗುತ್ತದೆ; ಮೂತ್ರಪಿಂಡ/ಹೃದಯ ಸಮಸ್ಯೆಯಿದ್ದರೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+        "consult_doctor": "ನಿರಂತರ ತಲೆಸುತ್ತು ಅಥವಾ ಬಾಯಾರಿಕೆ ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "urgent_warnings": "ಪ್ರಜ್ಞೆ ತಪ್ಪುವುದು ಅಥವಾ ದ್ರವ ಕುಡಿಯಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "follow_up_question": "ಇದು ದೈನಂದಿನ ಆರೋಗ್ಯಕ್ಕಾಗಿ ಕೇಳುತ್ತಿದ್ದೀರಾ ಅಥವಾ ಇಂದು ಸುಸ್ತು/ಬಾಯಾರಿಕೆ ಇದೆಯೇ?",
+        "non_diagnosis_note": "ಇದು ಸಾಮಾನ್ಯ ಆರೋಗ್ಯ ಮಾಹಿತಿ ಮಾತ್ರ."
+      },
+      "hi": {
+        "title": "हाइड्रेशन और दैनिक स्वास्थ्य",
+        "friendly_intro": "अच्छा सवाल है! पानी, संतुलित भोजन और नींद की नियमित आदतें रोज़ाना काफी मदद करती हैं।",
+        "possible_causes": "नियमित पानी, संतुलित आहार और अच्छी नींद ऊर्जा और पाचन को सहारा देते हैं।",
+        "self_care": "दिन भर साफ पानी पिएं, ताजे फल-सब्जियां खाएं और नियमित समय पर सोएं।",
+        "common_medicines_note": "हल्के निर्जलीकरण में साफ पानी या सही ढंग से बना ORS उपयोगी होता है; किडनी या हृदय की स्थिति में डॉक्टर से पूछें।",
+        "consult_doctor": "लगातार चक्कर, अत्यधिक प्यास या सूजन होने पर डॉक्टर से सलाह लें।",
+        "urgent_warnings": "बेहोशी, अत्यधिक भ्रम या पानी न पचने पर तुरंत 112 पर कॉल करें।",
+        "follow_up_question": "क्या आप रोज़मर्रा की तंदुरुस्ती के बारे में पूछ रहे हैं या आज पानी की कमी महसूस हो रही है?",
+        "non_diagnosis_note": "यह सामान्य स्वास्थ्य शिक्षा है।"
+      }
+    }
+  },
+  "medicines": {
+    "paracetamol": {
+      "keywords": ["paracetamol", "acetaminophen", "dolo", "crocin", "calpol", "ಪ್ಯಾರಸಿಟಮಾಲ್", "पैरासिटामोल", "पेरासिटामोल"],
+      "en": {
+        "generic_name": "Paracetamol (Acetaminophen)",
+        "common_uses": "Commonly used for mild fever, headaches, and everyday aches.",
+        "general_precautions": "Check labels carefully so you never double up on two medicines containing paracetamol. Ask a doctor first if you have liver issues, pregnancy, or take daily medicines.",
+        "common_side_effects": "Usually gentle when used properly; rare mild nausea or allergic skin rash means stop and check with a clinician.",
+        "important_warnings": "Taking above safe limits can harm the liver. Never guess pediatric doses — confirm with a qualified doctor or pharmacist.",
+        "doctor_pharmacist_advice": "Always double-check allergies, pregnancy, and interactions with a doctor or pharmacist."
+      },
+      "kn": {
+        "generic_name": "ಪ್ಯಾರಸಿಟಮಾಲ್ (Paracetamol / Acetaminophen)",
+        "common_uses": "ಸೌಮ್ಯ ಜ್ವರ, ತಲೆನೋವು ಅಥವಾ ಸಣ್ಣ ಮೈಕೈ ನೋವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ.",
+        "general_precautions": "ಒಂದೇ ಸಮಯದಲ್ಲಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಇರುವ ಎರಡು ಬೇರೆ ಔಷಧಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳದಂತೆ ಲೇಬಲ್ ಪರಿಶೀಲಿಸಿ. ಯಕೃತ್ತಿನ ಸಮಸ್ಯೆ ಅಥವಾ ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಮೊದಲು ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+        "common_side_effects": "ಸರಿಯಾದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಸಹಿಸಿಕೊಳ್ಳಲ್ಪಡುತ್ತದೆ; ಕೆಲವೊಮ್ಮೆ ಸೌಮ್ಯ ವಾಕರಿಕೆ ಅಥವಾ ಅಲರ್ಜಿ ದದ್ದು ಕಾಣಿಸಬಹುದು.",
+        "important_warnings": "ಸುರಕ್ಷಿತ ಮಿತಿಗಿಂತ ಹೆಚ್ಚು ಸೇವಿಸುವುದರಿಂದ ಯಕೃತ್ತಿಗೆ ಗಂಭೀರ ಹಾನಿಯಾಗಬಹುದು. ಮಕ್ಕಳಿಗೆ ವೈದ್ಯರ ಸಲಹೆಯಿಲ್ಲದೆ ನೀಡಬೇಡಿ.",
+        "doctor_pharmacist_advice": "ಯಾವುದೇ ಔಷಧಿ ಸೇವಿಸುವ ಮೊದಲು ಅಲರ್ಜಿ ಮತ್ತು ಇತರ ಔಷಧಿಗಳ ಬಗ್ಗೆ ವೈದ್ಯರು ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "generic_name": "पैरासिटामोल (Paracetamol / Acetaminophen)",
+        "common_uses": "हल्के बुखार, सिरदर्द या सामान्य दर्द को कम करने के लिए सामान्यतः उपयोग किया जाता है।",
+        "general_precautions": "एक साथ दो दवाओं में पैरासिटामोल न हो, इसके लिए लेबल ध्यान से पढ़ें। लिवर की समस्या, एलर्जी या गर्भावस्था में पहले डॉक्टर से पूछें।",
+        "common_side_effects": "सही उपयोग पर सामान्यतः सुरक्षित मानी जाती है; कभी-कभी हल्की मतली या एलर्जी के दाने हो सकते हैं।",
+        "important_warnings": "अधिक मात्रा लेने से लिवर को गंभीर नुकसान हो सकता है। बच्चों के लिए कभी भी बिना डॉक्टर/फार्मासिस्ट की सलाह के खुराक तय न करें।",
+        "doctor_pharmacist_advice": "किसी भी दवा से पहले अपनी एलर्जी और अन्य दवाओं के बारे में डॉक्टर या फार्मासिस्ट से सलाह लें।"
+      }
+    },
+    "ibuprofen": {
+      "keywords": ["ibuprofen", "brufen", "nsaid", "ಇಬುಪ್ರೊಫೇನ್", "इबुप्रोफेन"],
+      "en": {
+        "generic_name": "Ibuprofen (NSAID)",
+        "common_uses": "Commonly used as an anti-inflammatory pain and fever reliever for mild muscle, dental, or joint discomfort.",
+        "general_precautions": "Often cautioned in people with stomach ulcers, kidney disease, asthma, high blood pressure, heart conditions, or during pregnancy.",
+        "common_side_effects": "Stomach irritation, heartburn, or mild nausea (especially on an empty stomach).",
+        "important_warnings": "Frequent or high unsupervised use can harm the stomach lining and kidneys. Do not combine with other NSAIDs.",
+        "doctor_pharmacist_advice": "Ask a doctor or pharmacist whether this medicine fits your allergies and current prescriptions."
+      },
+      "kn": {
+        "generic_name": "ಇಬುಪ್ರೊಫೇನ್ (Ibuprofen)",
+        "common_uses": "ಸ್ನಾಯು, ಕೀಲು ಅಥವಾ ಹಲ್ಲಿನ ನೋವು ಮತ್ತು ಉರಿಯೂತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ.",
+        "general_precautions": "ಹೊಟ್ಟೆಯ ಹುಣ್ಣು, ಮೂತ್ರಪಿಂಡದ ಕಾಯಿಲೆ, ಅಸ್ತಮಾ, ಅಧಿಕ ರಕ್ತದೊತ್ತಡ ಇರುವವರು ಮತ್ತು ಗರ್ಭಿಣಿಯರು ವೈದ್ಯರ ಸಲಹೆಯಿಲ್ಲದೆ ಬಳಸಬಾರದು.",
+        "common_side_effects": "ಹೊಟ್ಟೆ ಉರಿ, ಅಜೀರ್ಣ ಅಥವಾ ವಾಕರಿಕೆ ಕಾಣಿಸಬಹುದು.",
+        "important_warnings": "ವೈದ್ಯಕೀಯ ಸಲಹೆಯಿಲ್ಲದೆ ದೀರ್ಘಕಾಲ ಬಳಸುವುದರಿಂದ ಹೊಟ್ಟೆ ಮತ್ತು ಮೂತ್ರಪಿಂಡದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+        "doctor_pharmacist_advice": "ಬಳಸುವ ಮೊದಲು ವೈದ್ಯರು ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಅನ್ನು ಕೇಳಿ."
+      },
+      "hi": {
+        "generic_name": "इबुप्रोफेन (Ibuprofen)",
+        "common_uses": "मांसपेशियों, जोड़ों या दांत के हल्के दर्द और सूजन को कम करने में उपयोग की जाती है।",
+        "general_precautions": "पेट के अल्सर, किडनी की बीमारी, अस्थमा, उच्च रक्तचाप या गर्भावस्था में इसे डॉक्टर की सलाह के बिना न लें।",
+        "common_side_effects": "पेट में जलन, एसिडिटी या हल्की मतली हो सकती है।",
+        "important_warnings": "अनावश्यक या अधिक उपयोग से पेट और गुर्दों पर बुरा असर पड़ सकता है।",
+        "doctor_pharmacist_advice": "अपनी स्थिति और अन्य दवाओं के अनुसार सलाह के लिए डॉक्टर या फार्मासिस्ट से पूछें।"
+      }
+    },
+    "cetirizine": {
+      "keywords": ["cetirizine", "cetzine", "antihistamine", "allergy medicine", "ಸೆಟಿರಿಜಿನ್", "सेटिरिज़िन", "सिट्रिज़िन"],
+      "en": {
+        "generic_name": "Cetirizine (Antihistamine)",
+        "common_uses": "Commonly used to relieve mild allergy symptoms such as sneezing, itchy/watery eyes, runny nose, or mild skin itching.",
+        "general_precautions": "Can cause mild drowsiness in some people; take care before driving and check with a doctor if you have kidney disease or are pregnant.",
+        "common_side_effects": "Drowsiness, dry mouth, or mild tiredness.",
+        "important_warnings": "Avoid alcohol alongside sedating allergy medicines. Seek emergency help for severe swelling of the face or throat.",
+        "doctor_pharmacist_advice": "Confirm suitability and interactions with a qualified doctor or pharmacist."
+      },
+      "kn": {
+        "generic_name": "ಸೆಟಿರಿಜಿನ್ (Cetirizine)",
+        "common_uses": "ಸೀನು, ಮೂಗು ಸೋರುವಿಕೆ, ಕಣ್ಣಿನ ತುರಿಕೆ ಅಥವಾ ಸೌಮ್ಯ ಚರ್ಮದ ಅಲರ್ಜಿ ಲಕ್ಷಣಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+        "general_precautions": "ಕೆಲವರಲ್ಲಿ ನಿದ್ರೆಯ ಮಂಪರು ತರಬಹುದು; ವಾಹನ ಚಲಾಯಿಸುವಾಗ ಎಚ್ಚರವಿರಲಿ. ಮೂತ್ರಪಿಂಡದ ಸಮಸ್ಯೆ ಇದ್ದಲ್ಲಿ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "common_side_effects": "ನಿದ್ರೆ ಬರುವುದು, ಬಾಯಿ ಒಣಗುವುದು ಅಥವಾ ಸೌಮ್ಯ ಆಯಾಸ.",
+        "important_warnings": "ಮುಖ ಅಥವಾ ಗಂಟಲಿನ ಊತದಂತಹ ಗಂಭೀರ ಅಲರ್ಜಿ ಇದ್ದರೆ ತಕ್ಷಣ ತುರ್ತು ಚಿಕಿತ್ಸೆ ಪಡೆಯಿರಿ.",
+        "doctor_pharmacist_advice": "ಬಳಸುವ ಮೊದಲು ವೈದ್ಯರು ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      },
+      "hi": {
+        "generic_name": "सेटिरिज़िन (Cetirizine)",
+        "common_uses": "छींकने, नाक बहने, आंखों में खुजली या हल्की एलर्जी के लक्षणों में राहत के लिए उपयोग की जाती है।",
+        "general_precautions": "इससे कुछ लोगों को नींद या सुस्ती आ सकती है; गाड़ी चलाते समय सावधानी रखें और किडनी की समस्या होने पर डॉक्टर से पूछें।",
+        "common_side_effects": "नींद आना, मुंह सूखना या हल्की थकान।",
+        "important_warnings": "चेहरे या गले में गंभीर सूजन जैसे लक्षण हों तो तुरंत आपातकालीन सहायता लें।",
+        "doctor_pharmacist_advice": "सही सलाह के लिए डॉक्टर या फार्मासिस्ट से परामर्श करें।"
+      }
+    },
+    "ors": {
+      "keywords": ["ors", "oral rehydration", "electrolyte", "electral", "ಒಆರ್‌ಎಸ್", "ओआरएस"],
+      "en": {
+        "generic_name": "Oral Rehydration Salts (ORS)",
+        "common_uses": "Used to replace lost fluids and salts during mild dehydration, fever, sweating, or loose motions.",
+        "general_precautions": "Mix strictly with clean drinking water as printed on the packet; do not boil once mixed. Patients on salt/fluid restrictions must ask a doctor first.",
+        "common_side_effects": "Generally very gentle; sipping slowly helps avoid nausea.",
+        "important_warnings": "Repeated vomiting, minimal urine, or dizziness needs urgent in-person medical evaluation.",
+        "doctor_pharmacist_advice": "Ask a pharmacist or doctor if symptoms continue."
+      },
+      "kn": {
+        "generic_name": "ಓರಲ್ ರೀಹೈಡ್ರೇಷನ್ ಸಾಲ್ಟ್ಸ್ (ORS)",
+        "common_uses": "ಸೌಮ್ಯ ನಿರ್ಜಲೀಕರಣ, ಜ್ವರ ಅಥವಾ ಭೇದಿಯ ಸಮಯದಲ್ಲಿ ಕಳೆದುಹೋದ ನೀರು ಮತ್ತು ಲವಣಾಂಶಗಳನ್ನು ತುಂಬಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+        "general_precautions": "ಪ್ಯಾಕೆಟ್ ಮೇಲಿನ ಸೂಚನೆಯಂತೆ ಶುದ್ಧ ಕುಡಿಯುವ ನೀರಿನಲ್ಲಿ ಮಾತ್ರ ತಯಾರಿಸಿ; ತಯಾರಿಸಿದ ದ್ರಾವಣವನ್ನು ಕುದಿಸಬೇಡಿ.",
+        "common_side_effects": "ಸಾಮಾನ್ಯವಾಗಿ ಸುರಕ್ಷಿತವಾಗಿದೆ; ನಿಧಾನವಾಗಿ ಕುಡಿಯುವುದು ಉತ್ತಮ.",
+        "important_warnings": "ನಿರಂತರ ವಾಂತಿ, ತೀವ್ರ ದೌರ್ಬಲ್ಯ ಅಥವಾ ಮೂತ್ರ ಕಡಿಮೆಯಾದರೆ ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಭೇಟಿಯಾಗಿ.",
+        "doctor_pharmacist_advice": "ಅಗತ್ಯವಿದ್ದರೆ ಫಾರ್ಮಸಿಸ್ಟ್ ಅಥವಾ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "generic_name": "ओरल रिहाइड्रेशन सॉल्ट्स (ORS)",
+        "common_uses": "हल्के निर्जलीकरण, बुखार या दस्त के दौरान पानी और आवश्यक लवणों की भरपाई के लिए उपयोग किया जाता है।",
+        "general_precautions": "पैकेट पर लिखे निर्देश के अनुसार साफ पीने के पानी में ही घोल बनाएं और घोल को उबालें नहीं।",
+        "common_side_effects": "सामान्यतः सुरक्षित है; धीरे-धीरे पीना बेहतर रहता है।",
+        "important_warnings": "लगातार उल्टी, अत्यधिक कमजोरी या बहुत कम पेशाब होने पर तुरंत डॉक्टर से मिलें।",
+        "doctor_pharmacist_advice": "लक्षण बने रहने पर डॉक्टर या फार्मासिस्ट से सलाह लें।"
+      }
+    },
+    "antacid": {
+      "keywords": ["antacid", "digene", "gelusil", "pantoprazole", "omeprazole", "ಅಂಟಾಸಿಡ್", "ಎಂಟಾಸಿಡ್", "एंटासिड"],
+      "en": {
+        "generic_name": "Antacids / Acid-Reducing Medicines (General Overview)",
+        "common_uses": "Commonly used for short-term relief of mild heartburn, acid reflux, or sour indigestion.",
+        "general_precautions": "Can affect how other medicines (iron, thyroid, or some antibiotics) absorb; patients with kidney issues should check with a clinician.",
+        "common_side_effects": "Mild constipation or loose stools depending on ingredients.",
+        "important_warnings": "Never assume chest pressure, tightness, or sweating is 'just gas' — call 112 immediately if cardiac symptoms are possible.",
+        "doctor_pharmacist_advice": "Ask a doctor or pharmacist if acidity recurs frequently or before combining with daily medicines."
+      },
+      "kn": {
+        "generic_name": "ಆಂಟಾಸಿಡ್‌ಗಳು (Antacids)",
+        "common_uses": "ಸೌಮ್ಯ ಎದೆಉರಿ, ಆಮ್ಲೀಯತೆ (Acidity) ಮತ್ತು ಅಜೀರ್ಣದಿಂದ ತಾತ್ಕಾಲಿಕ ಆರಾಮ ಪಡೆಯಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+        "general_precautions": "ಇವು ಇತರ ಔಷಧಿಗಳ ಹೀರಿಕೊಳ್ಳುವಿಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು; ಮೂತ್ರಪಿಂಡ ಸಮಸ್ಯೆ ಇದ್ದವರು ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "common_side_effects": "ಘಟಕಗಳ ಆಧಾರದ ಮೇಲೆ ಸೌಮ್ಯ ಮಲಬದ್ಧತೆ ಅಥವಾ ಸಡಿಲ ಮಲ ಉಂಟಾಗಬಹುದು.",
+        "important_warnings": "ಎದೆ ನೋವು ಅಥವಾ ಬಿಗಿತವನ್ನು ಕೇವಲ 'ಗ್ಯಾಸ್' ಎಂದು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ; ತಕ್ಷಣ 112 ಕ್ಕೆ ಕರೆ ಮಾಡಿ.",
+        "doctor_pharmacist_advice": "ವೈದ್ಯರು ಅಥವಾ ಫಾರ್ಮಸಿಸ್ಟ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "generic_name": "एंटासिड्स (Antacids)",
+        "common_uses": "हल्की सीने की जलन, एसिडिटी और अपच में अस्थायी आराम के लिए उपयोग किए जाते हैं।",
+        "general_precautions": "कुछ एंटासिड आयरन या थायरॉइड जैसी अन्य दवाओं के अवशोषण को प्रभावित कर सकते हैं; किडनी रोगियों को डॉक्टर से पूछना चाहिए।",
+        "common_side_effects": "हल्का कब्ज या पतला दस्त हो सकता है।",
+        "important_warnings": "सीने में दर्द या दबाव को सामान्य गैस/एसिडिटी समझकर नजरअंदाज न करें; तुरंत 112 पर कॉल करें।",
+        "doctor_pharmacist_advice": "लगातार लक्षण होने पर डॉक्टर या फार्मासिस्ट से सलाह लें।"
+      }
+    }
+  }
+}
